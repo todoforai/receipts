@@ -1,0 +1,616 @@
+{
+  "usage": {
+    "prompt_tokens": 780531,
+    "completion_tokens": 42956,
+    "total_tokens": 823487,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 36230
+    }
+  },
+  "seconds": 623,
+  "findings": [
+    {
+      "title": "Georgia plant: 400k capacity, 2022 construction, 2024 production; R2 later moved to Normal",
+      "topic": "Factory and R2 program",
+      "promised_on": "2021-12-16",
+      "due": "Construction summer 2022; production 2024",
+      "verdict": "broken",
+      "explanation": "The Georgia plant was promised for construction in 2022 and production in 2024, with R2 later assigned there for 2026. Construction groundbreaking only occurred in September 2025, R2 was moved to Normal for its 2026 launch, and Georgia production is now targeted for late 2028.",
+      "evidence": [
+        {
+          "file": null,
+          "line": 82,
+          "quote": "plan to begin construction on our second manufacturing facility in the summer of 2022."
+        },
+        {
+          "file": "rivn/2021-12-16_letter_d236890dex992.txt",
+          "line": 85,
+          "quote": "We anticipate starting production in this facility in 2024"
+        },
+        {
+          "file": "rivn/2021-12-16_letter_d236890dex992.txt",
+          "line": 86,
+          "quote": "to 400,000 vehicles annually."
+        },
+        {
+          "file": "rivn/2023-02-28_10-K.txt",
+          "line": 180,
+          "quote": "We plan to produce our next generation consumer vehicle platform, the R2, at this facility."
+        },
+        {
+          "file": "rivn/2024-02-21_letter_ex-9924q23shareholderletter.txt",
+          "line": 38,
+          "quote": "production at our greenfield facility in Georgia. We aim to start production in 2026"
+        },
+        {
+          "file": "rivn/2024-05-07_letter_ex-991pressrelease1q24earn.txt",
+          "line": 12,
+          "quote": "This is expected to enable start of production for R2 in the first half of 2026 and save over $2.25 billion, as compared to the original forecast of launching R2 production at Rivian\u2019s Georgia site."
+        },
+        {
+          "file": "rivn/2026-04-30_letter_ex-9911q26rivianearningspr.txt",
+          "line": 17,
+          "quote": "The company remains on track for vehicle production in Georgia to begin in late 2028."
+        }
+      ],
+      "verified": false
+    },
+    {
+      "title": "R2 entry price of about $45,000 slipped to the Standard variant in late 2027",
+      "topic": "R2 pricing",
+      "promised_on": "2024-05-07",
+      "due": "2026 launch; $45k variant late 2027",
+      "verdict": "late",
+      "explanation": "R2 launched in 2026, but the around-$45,000 version is now described as an additional Standard variant expected in late 2027, so the promised entry price did not arrive with the launch.",
+      "evidence": [
+        {
+          "file": "rivn/2024-05-07_letter_ex-9921q24shareholderletter.txt",
+          "line": 55,
+          "quote": "The price starts at around $45,000 with production slated to begin in the first half of 2026."
+        },
+        {
+          "file": "rivn/2026-04-30_letter_ex-9921q26rivianearnings.txt",
+          "line": 11,
+          "quote": "An additional R 2 Standard variant starting at around $45,000 is expected to start deliveries in late 2027"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Positive gross profit in 2024 was narrowed to Q4; full-year positive gross profit came in 2025",
+      "topic": "Profitability",
+      "promised_on": "2023-05-09",
+      "due": "2024",
+      "verdict": "late",
+      "explanation": "The 2024 goal was repeatedly rephrased as a fourth-quarter 2024 target. Q4 2024 was positive, but full-year 2024 gross profit was still negative $1.2 billion; the company only achieved positive full-year gross profit in 2025.",
+      "evidence": [
+        {
+          "file": "rivn/2023-05-09_letter_ex-9921q23shareholderletter.txt",
+          "line": 46,
+          "quote": "Our target of generating positive gross profit in 2024 is composed of several drivers across the business."
+        },
+        {
+          "file": "rivn/2024-02-21_letter_ex-9924q23shareholderletter.txt",
+          "line": 64,
+          "quote": "We expect to achieve modest gross profit in the fourth quarter of 2024."
+        },
+        {
+          "file": "rivn/2025-02-20_letter_ex-9924q24shareholderletter.txt",
+          "line": 23,
+          "quote": "Achieved $170 million positive gross profit in the fourth quarter 2024, with $110 million from the automotive segment and $60 million from the software and services segment"
+        },
+        {
+          "file": "rivn/2025-02-20_letter_ex-9924q24shareholderletter.txt",
+          "line": 139,
+          "quote": "For the year 2024, we generated total consolidated negative gross profit of $(1,200) million, as compared to $(2,030) million in 2023."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "2024 production guidance of 57,000 vehicles was cut and missed",
+      "topic": "Production volume",
+      "promised_on": "2024-02-21",
+      "due": "2024",
+      "verdict": "broken",
+      "explanation": "The company first guided to 57,000 units, later reaffirmed only 47,000-49,000, and produced 49,476 vehicles in 2024.",
+      "evidence": [
+        {
+          "file": "rivn/2024-02-21_letter_ex-9924q23shareholderletter.txt",
+          "line": 63,
+          "quote": "We expect 2024 production to be flat year-over-year with total units of 57,000."
+        },
+        {
+          "file": "rivn/2024-11-07_letter_ex-9923q24shareholderletter.txt",
+          "line": 117,
+          "quote": "We are reaffirming our production guidance of between 47,000 to 49,000 vehicles."
+        },
+        {
+          "file": "rivn/2025-02-20_letter_ex-991pressrelease4q24earn.txt",
+          "line": 13,
+          "quote": "For the full-year 2024, Rivian produced 49,476 vehicles and delivered 51,579."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "2025 delivery guidance of 46,000-51,000 was cut and missed",
+      "topic": "Deliveries",
+      "promised_on": "2025-02-20",
+      "due": "2025",
+      "verdict": "broken",
+      "explanation": "The initial 2025 range was cut to 40,000-46,000 and later to 41,500-43,500. Actual 2025 deliveries were 42,247.",
+      "evidence": [
+        {
+          "file": "rivn/2025-02-20_letter_ex-991pressrelease4q24earn.txt",
+          "line": 22,
+          "quote": "Vehicles Delivered 46,000 - 51,000"
+        },
+        {
+          "file": "rivn/2025-05-06_letter_ex-991pressrelease1q25earn.txt",
+          "line": 21,
+          "quote": "Vehicles Delivered 40,000 - 46,000"
+        },
+        {
+          "file": "rivn/2026-02-12_letter_ex-991pressrelease4q25earn.txt",
+          "line": 28,
+          "quote": "42,247 vehicles were delivered to customers."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "R2 production and deliveries began in the first half of 2026",
+      "topic": "R2 launch",
+      "promised_on": "2024-05-07",
+      "due": "First half 2026",
+      "verdict": "kept",
+      "explanation": "R2 production started in April 2026 and external customer deliveries began on June 9, 2026, within the promised first half of 2026.",
+      "evidence": [
+        {
+          "file": "rivn/2024-05-07_letter_ex-9921q24shareholderletter.txt",
+          "line": 56,
+          "quote": "with production slated to begin in the first half of 2026."
+        },
+        {
+          "file": "rivn/2025-11-04_letter_ex-9923q25shareholderletter.txt",
+          "line": 36,
+          "quote": "We remain on track to begin R2 deliveries from our Normal, Illinois factory in the first half of 2026"
+        },
+        {
+          "file": "rivn/2026-07-30_letter_ex-9912q26rivianearningspr.txt",
+          "line": 15,
+          "quote": "On June 9, Rivian began external deliveries of R2"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Normal Factory capacity target of 200,000 was later exceeded with 215,000",
+      "topic": "Manufacturing capacity",
+      "promised_on": "2021-12-16",
+      "due": "No fixed date",
+      "verdict": "kept",
+      "explanation": "Rivian originally planned to raise Normal capacity from 150,000 to 200,000. It later outlined 215,000 units of total annual capacity after R2 expansion.",
+      "evidence": [
+        {
+          "file": "rivn/2021-12-16_letter_d236890dex992.txt",
+          "line": 43,
+          "quote": "we plan to increase it to 200,000 vehicles with additional investment on our R1 line."
+        },
+        {
+          "file": "rivn/2024-05-07_letter_ex-9921q24shareholderletter.txt",
+          "line": 81,
+          "quote": "Total expected Normal capacity following R2 launch and plant changes: 215,000 units of total annual capacity across R1T, R1S, EDV, RCV, and R2."
+        },
+        {
+          "file": "rivn/2026-02-12_10-K.txt",
+          "line": 190,
+          "quote": "The Normal Factory is equipped to produce up to 215,000 vehicles annually when the equipment is operated at full rate and on multiple shifts."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "2023 production guidance of 50,000 was exceeded",
+      "topic": "Production volume",
+      "promised_on": "2023-05-09",
+      "due": "2023",
+      "verdict": "kept",
+      "explanation": "Rivian produced 57,232 vehicles in 2023, more than 7,000 above its initial 50,000 guidance.",
+      "evidence": [
+        {
+          "file": "rivn/2023-05-09_letter_ex-9921q23shareholderletter.txt",
+          "line": 25,
+          "quote": "Our 2023 production guidance of 50,000 vehicles remains on track, representing a 100% increase from 2022."
+        },
+        {
+          "file": "rivn/2024-02-21_letter_ex-991pressrelease4q23earn.txt",
+          "line": 11,
+          "quote": "On a full-year basis, the company produced 57,232 vehicles and delivered 50,122, more than doubling production and deliveries from 2022, and exceeded its initial production guidance by more than 7,000 vehicles."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Full-year 2025 modest gross profit",
+      "topic": "Profitability",
+      "promised_on": "2025-02-20",
+      "due": "2025",
+      "verdict": "kept",
+      "explanation": "Rivian delivered full-year 2025 consolidated gross profit of $144 million, in line with its modest positive gross profit target.",
+      "evidence": [
+        {
+          "file": "rivn/2025-02-20_letter_ex-9924q24shareholderletter.txt",
+          "line": 123,
+          "quote": "We expect to achieve a modest gross profit for the full year 2025."
+        },
+        {
+          "file": "rivn/2025-05-06_letter_ex-9921q25shareholderletter.txt",
+          "line": 112,
+          "quote": "continue to expect to achieve modest positive gross profit for the full year 2025."
+        },
+        {
+          "file": "rivn/2026-02-12_letter_ex-991pressrelease4q25earn.txt",
+          "line": 8,
+          "quote": "Delivered $120 million of consolidated gross profit for fourth quarter and $144 million for full year 2025, a more than $1.3 billion improvement compared to full year 2024"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "2024 Adjusted EBITDA target of $(2,700) million was essentially met",
+      "topic": "Cost target",
+      "promised_on": "2024-02-21",
+      "due": "2024",
+      "verdict": "kept",
+      "explanation": "Rivian guided to $(2,700) million of 2024 Adjusted EBITDA and reported $(2,689) million.",
+      "evidence": [
+        {
+          "file": "rivn/2024-02-21_letter_ex-9924q23shareholderletter.txt",
+          "line": 149,
+          "quote": "Adjusted EBITDA is expected to be $(2,700) million in 2024."
+        },
+        {
+          "file": "rivn/2025-02-20_letter_ex-9924q24shareholderletter.txt",
+          "line": 151,
+          "quote": "was $(2,689) million as compared to $(3,789) million in 2023."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Enduro drive unit and LFP pack rollout slipped from 2022 to Q1 2023 for commercial vans",
+      "topic": "Battery and drive units",
+      "promised_on": "2022-03-10",
+      "due": "End 2022 for EDV Enduro; LFP in RCV 2022 and R1 2024",
+      "verdict": "late",
+      "explanation": "Enduro and LFP reached commercial vans in Q1 2023, later than the end-2022/2022 promises. The R1 Standard Range variant did arrive in 2024.",
+      "evidence": [
+        {
+          "file": "rivn/2022-03-10_letter_ex992rivian-q4x2021xshar.txt",
+          "line": 14,
+          "quote": "By the end of this year, we plan to begin utilizing this new drive unit in our EDVs."
+        },
+        {
+          "file": "rivn/2022-03-10_letter_ex992rivian-q4x2021xshar.txt",
+          "line": 14,
+          "quote": "which we plan to utilize in the RCV platform beginning in 2022 and R1 platform in 2024."
+        },
+        {
+          "file": "rivn/2023-05-09_letter_ex-9921q23shareholderletter.txt",
+          "line": 36,
+          "quote": "This includes successfully launching our in-house Enduro motor line as well as our LFP battery pack into the commercial vehicles."
+        },
+        {
+          "file": "rivn/2024-05-07_letter_ex-9921q24shareholderletter.txt",
+          "line": 23,
+          "quote": "Additionally, the introduction of the Standard Range R1 variant brought more accessible pricing to the R1 platform."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Dual-Motor R1 arrived in Q2 2023, ahead of second-half 2023 promise",
+      "topic": "R1 powertrain",
+      "promised_on": "2022-03-10",
+      "due": "Second half 2023",
+      "verdict": "kept",
+      "explanation": "Rivian integrated Dual-Motor R1 variants in the second quarter of 2023, earlier than promised.",
+      "evidence": [
+        {
+          "file": "rivn/2022-03-10_letter_ex992rivian-q4x2021xshar.txt",
+          "line": 14,
+          "quote": "We intend to begin offering the Dual-Motor AWD system in our R1 products in the second half of 2023"
+        },
+        {
+          "file": "rivn/2023-08-08_letter_ex-9922q23shareholderletter.txt",
+          "line": 33,
+          "quote": "we began integrating these motors as Dual-Motor variants in the R1 platform during the second quarter of 2023"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Second-generation Quad-Motor R1 launched in 2025",
+      "topic": "R1 powertrain",
+      "promised_on": "2024-11-07",
+      "due": "2025",
+      "verdict": "kept",
+      "explanation": "Rivian started deliveries of the second-generation Quad-Motor R1 in 2025.",
+      "evidence": [
+        {
+          "file": "rivn/2024-11-07_letter_ex-9923q24shareholderletter.txt",
+          "line": 84,
+          "quote": "we expect to launch the Quad-Motor variant in 2025."
+        },
+        {
+          "file": "rivn/2025-08-05_letter_ex-991pressrelease2q25earn.txt",
+          "line": 16,
+          "quote": "This quarter Rivian started deliveries of its second-generation Quad-Motor R1."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Tesla Supercharger access arrived in spring 2024 via NACS",
+      "topic": "Charging",
+      "promised_on": "2023-08-08",
+      "due": "Spring 2024",
+      "verdict": "kept",
+      "explanation": "Rivian announced NACS adoption and later enabled access to over 15,000 Tesla Superchargers in the first quarter of 2024.",
+      "evidence": [
+        {
+          "file": "rivn/2023-08-08_letter_ex-9922q23shareholderletter.txt",
+          "line": 66,
+          "quote": "Rivian drivers will have access to more than 12,000 Superchargers as early as spring 2024."
+        },
+        {
+          "file": "rivn/2024-05-07_letter_ex-9921q24shareholderletter.txt",
+          "line": 94,
+          "quote": "enabling access to over 15,000 Tesla Superchargers."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Autonomy+ paid subscriptions began in April 2026",
+      "topic": "Autonomy software",
+      "promised_on": "2026-02-12",
+      "due": "April 2026",
+      "verdict": "kept",
+      "explanation": "Rivian began charging for Autonomy+ on April 4, 2026, at $2,500 one-time or $49.99 per month.",
+      "evidence": [
+        {
+          "file": "rivn/2026-02-12_10-K.txt",
+          "line": 179,
+          "quote": "We expect to begin charging a one-time or month-to-month fee for Autonomy+ advanced driver assistance features in consumer vehicles starting in April 2026."
+        },
+        {
+          "file": "rivn/2026-04-30_letter_ex-9921q26rivianearnings.txt",
+          "line": 10,
+          "quote": "On April 4, began paid subscriptions for Autonomy+ priced at either a one-time fee of $2,500 or $49.99 per month"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Point-to-Point autonomy: limited late 2026, general release 2027",
+      "topic": "Autonomy",
+      "promised_on": "2026-07-30",
+      "due": "Late 2026 initial; 2027 general",
+      "verdict": "pending",
+      "explanation": "Rivian still targets an invitation-only Point to Point rollout later in 2026, with general subscriber release expected in 2027.",
+      "evidence": [
+        {
+          "file": "rivn/2026-07-30_letter_ex-9922q26rivianearnings.txt",
+          "line": 12,
+          "quote": "Point-to-Point Initial launch targeted late 2026"
+        },
+        {
+          "file": "rivn/2026-10-29_letter_ex-9913q26rivianearningspr.txt",
+          "line": 16,
+          "quote": "A limited rollout of Point to Point is expected to begin later this year via the invitation-only Autonomy Early Access Program, with a general release to all Autonomy+ subscribers expected in 2027."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Uber robotaxi partnership for up to 50,000 autonomous R2s",
+      "topic": "Robotaxi",
+      "promised_on": "2026-04-30",
+      "due": "Through 2031, with 2030 option",
+      "verdict": "pending",
+      "explanation": "The Uber partnership targets 10,000 autonomous R2 robotaxis with an option for 40,000 more in 2030. The first $250 million Uber milestone investment is still targeted for the end of 2026.",
+      "evidence": [
+        {
+          "file": "rivn/2026-04-30_letter_ex-9911q26rivianearningspr.txt",
+          "line": 10,
+          "quote": "Robotaxi partnership with Uber to deploy up to 50,000 fully autonomous robotaxis"
+        },
+        {
+          "file": "rivn/2026-10-29_letter_ex-9923q26rivianearnings.txt",
+          "line": 12,
+          "quote": "We expect to achieve our next milestone by the end of this year, which is anticipated to unlock an additional $250 million of equity investment from Uber to support our autonomy development roadmap."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Department of Energy loan: first draw now expected by early 2027",
+      "topic": "Capital",
+      "promised_on": "2026-04-30",
+      "due": "Early 2027",
+      "verdict": "pending",
+      "explanation": "Rivian has not drawn on the DOE loan yet; it continues to guide to a first draw by early 2027 subject to conditions.",
+      "evidence": [
+        {
+          "file": "rivn/2026-04-30_letter_ex-9911q26rivianearningspr.txt",
+          "line": 18,
+          "quote": "Rivian now expects to draw on the loan by early 2027, subject to meeting certain conditions."
+        },
+        {
+          "file": "rivn/2026-10-29_letter_ex-9923q26rivianearnings.txt",
+          "line": 16,
+          "quote": "first draw expected by early 2027"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Volkswagen Group investment: up to $5 billion announced, partially received",
+      "topic": "Capital",
+      "promised_on": "2024-08-06",
+      "due": "Multi-year, subject to milestones",
+      "verdict": "pending",
+      "explanation": "Volkswagen Group invested an initial $1 billion and later another $1 billion, but the remaining tranches are still subject to milestones and regulatory approvals.",
+      "evidence": [
+        {
+          "file": "rivn/2024-08-06_letter_ex-991pressrelease2q24earn.txt",
+          "line": 11,
+          "quote": "As part of the deal, Volkswagen Group has invested an initial $1 billion in Rivian, with $4 billion in planned additional investment, for a total expected deal size of $5 billion."
+        },
+        {
+          "file": "rivn/2025-08-05_letter_ex-991pressrelease2q25earn.txt",
+          "line": 11,
+          "quote": "Rivian received a $1 billion equity investment from Volkswagen Group on June 30"
+        },
+        {
+          "file": "rivn/2026-04-30_letter_ex-9911q26rivianearningspr.txt",
+          "line": 20,
+          "quote": "Achieving this milestone unlocked a $1 billion equity investment in Rivian by Volkswagen Group, which we received today."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "2026 delivery guidance raised from 62,000-67,000 to 67,000-70,000",
+      "topic": "Deliveries",
+      "promised_on": "2026-02-12",
+      "due": "2026",
+      "verdict": "pending",
+      "explanation": "The 2026 range has been raised twice and the year is not complete.",
+      "evidence": [
+        {
+          "file": "rivn/2026-02-12_letter_ex-991pressrelease4q25earn.txt",
+          "line": 46,
+          "quote": "Vehicles Delivered 62,000 - 67,000"
+        },
+        {
+          "file": "rivn/2026-07-30_letter_ex-9912q26rivianearningspr.txt",
+          "line": 60,
+          "quote": "Vehicles Delivered 65,000 \u2013 70,000"
+        },
+        {
+          "file": "rivn/2026-10-29_letter_ex-9913q26rivianearningspr.txt",
+          "line": 57,
+          "quote": "Vehicles Delivered 67,000 \u2013 70,000"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "All R2 battery cells to be U.S.-produced starting in 2027",
+      "topic": "Battery sourcing",
+      "promised_on": "2024-11-07",
+      "due": "2027",
+      "verdict": "pending",
+      "explanation": "Rivian set a 2027 target for U.S.-produced R2 cells; the deadline has not passed.",
+      "evidence": [
+        {
+          "file": "rivn/2025-11-04_letter_ex-9923q25shareholderletter.txt",
+          "line": 41,
+          "quote": "we expect all R2 cells to be produced in the U.S. starting in 2027."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "2021 production target of 1,200 vehicles was missed",
+      "topic": "Production volume",
+      "promised_on": "2021-12-16",
+      "due": "2021",
+      "verdict": "broken",
+      "explanation": "Rivian produced 1,015 vehicles in 2021, short of its 1,200 target, though it had already warned of a shortfall.",
+      "evidence": [
+        {
+          "file": "rivn/2021-12-16_letter_d236890dex992.txt",
+          "line": 48,
+          "quote": "our 2021 production target of 1,200"
+        },
+        {
+          "file": "rivn/2022-03-10_letter_ex992rivian-q4x2021xshar.txt",
+          "line": 11,
+          "quote": "We produced 1,015 and delivered 920 vehicles for the full year 2021."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "First saleable EDV delivered to Amazon in December 2021",
+      "topic": "Commercial vehicle launch",
+      "promised_on": "2021-12-16",
+      "due": "December 2021",
+      "verdict": "kept",
+      "explanation": "Rivian delivered the first production EDV to Amazon at the end of 2021, as promised.",
+      "evidence": [
+        {
+          "file": "rivn/2021-12-16_letter_d236890dex992.txt",
+          "line": 40,
+          "quote": "We plan to deliver our first saleable EDVs to Amazon this month."
+        },
+        {
+          "file": "rivn/2022-03-10_letter_ex992rivian-q4x2021xshar.txt",
+          "line": 16,
+          "quote": "At the end of 2021, we sold the first production EDV to Amazon."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "2022 Adjusted EBITDA target of $(4,750) million was missed",
+      "topic": "Cost target",
+      "promised_on": "2022-03-10",
+      "due": "2022",
+      "verdict": "broken",
+      "explanation": "Rivian guided to $(4,750) million of 2022 Adjusted EBITDA but reported $(5,217) million.",
+      "evidence": [
+        {
+          "file": "rivn/2022-03-10_letter_ex992rivian-q4x2021xshar.txt",
+          "line": 22,
+          "quote": "is estimated to be ($4,750) million in 2022"
+        },
+        {
+          "file": "rivn/2024-02-21_letter_ex-991pressrelease4q23earn.txt",
+          "line": 30,
+          "quote": "was $(3,981) million as compared to $(5,217) million in 2022."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Amazon 100,000 EDV order remains incomplete; over 40,000 active by mid-2026",
+      "topic": "Commercial vehicle volume",
+      "promised_on": "2021-12-16",
+      "due": "No fixed deadline",
+      "verdict": "pending",
+      "explanation": "Amazon\u2019s initial order was 100,000 EDVs subject to modification. By Q2 2026 Amazon had over 40,000 Rivian EDVs active, with no fixed completion date.",
+      "evidence": [
+        {
+          "file": "rivn/2021-12-16_letter_d236890dex992.txt",
+          "line": 25,
+          "quote": "Amazon has ordered an initial volume of 100,000 EDVs globally, subject to modification"
+        },
+        {
+          "file": "rivn/2026-07-30_letter_ex-9912q26rivianearningspr.txt",
+          "line": 17,
+          "quote": "Amazon now has over 40,000 custom-built Rivian Electric Delivery Vans active in its fleet"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

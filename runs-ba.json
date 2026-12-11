@@ -1,0 +1,199 @@
+{
+  "usage": {
+    "prompt_tokens": 3226040,
+    "completion_tokens": 26537,
+    "total_tokens": 3252577,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 24659
+    }
+  },
+  "seconds": 559,
+  "findings": [
+    {
+      "title": "787 entry into service promised for 2008",
+      "topic": "787 program",
+      "promised_on": "2005-02-02",
+      "due": "2008",
+      "verdict": "late",
+      "explanation": "Boeing said the 787 was timed for delivery in 2008, but the first 787 was delivered to ANA in September 2011 after repeated schedule slips.",
+      "evidence": [
+        {
+          "file": "ba/2005-02-02_letter_dex991.txt",
+          "line": 659,
+          "quote": "Development of the 787 is timed for delivery into strong markets in 2008. These healthy market conditions, combined with a strong focus on operational execution, underpin the Company\u2019s outlook for solid revenue and earnings growth."
+        },
+        {
+          "file": "ba/2011-10-26_letter_d245728dex991.txt",
+          "line": 255,
+          "quote": "first 787 Dreamliner was delivered to launch customer, ANA, and, in October, the first 747-8 Freighter was delivered to Cargolux."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "777X first delivery promised for 2020",
+      "topic": "777X program",
+      "promised_on": "2014-02-14",
+      "due": "2020",
+      "verdict": "broken",
+      "explanation": "The 2020 delivery target was re-promised and slipped repeatedly; the latest document now targets first delivery in 2027 and records a $4.9 billion pre-tax charge.",
+      "evidence": [
+        {
+          "file": "ba/2015-02-12_10-K.txt",
+          "line": 1272,
+          "quote": "* The accounting quantity for the 777X will be determined in the year of first airplane delivery, targeted for 2020."
+        },
+        {
+          "file": "ba/2022-04-27_letter_a202203mar318kprex991.txt",
+          "line": 68,
+          "quote": "Delivery of the first 777-9 airplane is now expected in 2025, which reflects an updated assessment of the time required to meet certification requirements."
+        },
+        {
+          "file": "ba/2025-10-29_letter_a202509sep308kprex991.txt",
+          "line": 57,
+          "quote": "During the quarter, the company updated its assessment of the 777-9 certification timeline and now anticipates first delivery in 2027, resulting in a pre-tax earnings charge of $4.9 billion."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "KC-46 initial 18 tankers promised by August 2017",
+      "topic": "KC-46 Tanker",
+      "promised_on": "2015-07-17",
+      "due": "2017-08",
+      "verdict": "late",
+      "explanation": "Boeing held to the 2017 initial-production delivery schedule at the time of the charge, but the first KC-46A was not delivered until January 2019; 28 had been delivered by December 2019.",
+      "evidence": [
+        {
+          "file": "ba/2015-07-17_letter_a201507jul17exhibit991.txt",
+          "line": 21,
+          "quote": "meet our commitments for delivering the initial 18 tankers to the U.S. Air Force by August 2017 and building 179 tankers by 2027"
+        },
+        {
+          "file": "ba/2020-01-31_10-K.txt",
+          "line": 4582,
+          "quote": "In January 2019, we delivered the first KC-46A to the USAF, and by December 2019, we had delivered a total of 28 aircraft."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "737 MAX return to service assumed for fourth-quarter 2019",
+      "topic": "737 MAX grounding",
+      "promised_on": "2019-07-18",
+      "due": "2019-Q4",
+      "verdict": "late",
+      "explanation": "Boeing assumed regulatory approval would begin in fourth-quarter 2019, later assumed mid-2020, and the FAA did not rescind the U.S. grounding order until late 2020.",
+      "evidence": [
+        {
+          "file": "ba/2019-07-18_letter_a201907jul18exhibit991.txt",
+          "line": 14,
+          "quote": "the company has assumed that regulatory approval of 737 MAX return to service in the U.S. and other jurisdictions begins early in the fourth quarter 2019."
+        },
+        {
+          "file": "ba/2020-01-31_10-K.txt",
+          "line": 5034,
+          "quote": "We have assumed that regulatory approval of the 737 MAX will enable deliveries to resume during mid-2020."
+        },
+        {
+          "file": "ba/2021-01-27_letter_d117509dex991.txt",
+          "line": 131,
+          "quote": "The return to service of the 737 MAX in the U.S. and several other markets was an important step, and Boeing continues to follow the lead of global"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "737 production rate promised at 57 per month in 2019",
+      "topic": "737 production rate",
+      "promised_on": "2016-02-10",
+      "due": "2019",
+      "verdict": "broken",
+      "explanation": "The planned 57-per-month rate did not occur in 2019; Boeing later cut and suspended 737 production, and as of mid-2026 it was transitioning to 47 per month.",
+      "evidence": [
+        {
+          "file": "ba/2016-02-10_10-K.txt",
+          "line": 1289,
+          "quote": "We are currently producing at a rate of 42 per month and plan an additional increase to 47 per month in 2017. We plan to further increase the rate to 52 per month in 2018 and to 57 per month in 2019."
+        },
+        {
+          "file": "ba/2019-07-18_letter_a201907jul18exhibit991.txt",
+          "line": 14,
+          "quote": "gradual increase in the 737 production rate from 42 per month to 57 per month in 2020"
+        },
+        {
+          "file": "ba/2026-07-28_letter_a202606jun308kprex991.txt",
+          "line": 55,
+          "quote": "The 737 program began transitioning production to 47 per month rate in the quarter and activated low-rate initial production on the 737 North Line in July."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "787 production rate promised at 14 per month by end of decade",
+      "topic": "787 production rate",
+      "promised_on": "2013-10-23",
+      "due": "2020-12-31",
+      "verdict": "kept",
+      "explanation": "Boeing reached a 14-per-month 787 rate before cutting it; the January 2020 release refers to 14 per month as the current rate before a planned reduction to 12.",
+      "evidence": [
+        {
+          "file": "ba/2013-10-23_letter_Exhibit991.txt",
+          "line": 234,
+          "quote": "With the successful launch of the 787-10 and continued strong demand for the 787 family of airplanes, the company intends to increase the 787 production rate from 10 to 12 per month in 2016, with plans to increase to 14 per month before the end of the decade."
+        },
+        {
+          "file": "ba/2020-01-29_letter_d856652dex991.txt",
+          "line": 266,
+          "quote": "As previously announced, the 787 production rate will be reduced from the current rate of 14 airplanes per month to 12 airplanes per month in late 2020."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "747-8 Freighter delivery promised for mid-2011",
+      "topic": "747-8 program",
+      "promised_on": "2010-10-20",
+      "due": "2011-mid",
+      "verdict": "late",
+      "explanation": "Boeing planned the first 747-8 delivery for mid-2011, but the first 747-8 Freighter was delivered to Cargolux in October 2011.",
+      "evidence": [
+        {
+          "file": "ba/2010-10-20_letter_dex991.txt",
+          "line": 272,
+          "quote": "Delivery of the first 747-8 is planned for mid-2011, and a fifth flight test aircraft is being added to support the test schedule."
+        },
+        {
+          "file": "ba/2011-10-26_letter_d245728dex991.txt",
+          "line": 255,
+          "quote": "first 787 Dreamliner was delivered to launch customer, ANA, and, in October, the first 747-8 Freighter was delivered to Cargolux."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "777X first flight promised for early 2020",
+      "topic": "777X first flight",
+      "promised_on": "2019-10-23",
+      "due": "2020-early",
+      "verdict": "kept",
+      "explanation": "The 777X first flight occurred on January 25, 2020, within the promised early-2020 window, although the separate first-delivery target later slipped.",
+      "evidence": [
+        {
+          "file": "ba/2019-10-23_letter_d821558dex991.txt",
+          "line": 263,
+          "quote": "The 777X program is progressing through pre-flight testing and remains on track for first flight in early 2020."
+        },
+        {
+          "file": "ba/2020-01-29_letter_d856652dex991.txt",
+          "line": 268,
+          "quote": "The first flight of the 777X was completed on January 25"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

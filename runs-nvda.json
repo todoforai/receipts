@@ -1,0 +1,320 @@
+{
+  "usage": {
+    "prompt_tokens": 2354629,
+    "completion_tokens": 41441,
+    "total_tokens": 2396070,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 38621
+    }
+  },
+  "seconds": 769,
+  "findings": [
+    {
+      "title": "Close the Arm acquisition in Q1 calendar 2022",
+      "topic": "Arm acquisition",
+      "promised_on": "2021-02-26",
+      "due": "Q1 calendar 2022",
+      "verdict": "broken",
+      "explanation": "NVIDIA said it expected to close the $40 billion Arm purchase in the first quarter of calendar 2022, but the parties terminated the Share Purchase Agreement on February 8, 2022 and NVIDIA later wrote off a $1.35 billion prepayment.",
+      "evidence": [
+        {
+          "file": "nvda/2021-02-26_10-K.txt",
+          "line": 1124,
+          "quote": "We believe the closing of the acquisition will likely occur in the first quarter of calendar year 2022."
+        },
+        {
+          "file": "nvda/2022-03-18_10-K.txt",
+          "line": 150,
+          "quote": "On February 8, 2022, NVIDIA and SoftBank Group Corp., or SoftBank, announced the termination of the Share Purchase Agreement whereby NVIDIA would have acquired Arm Limited, or Arm, from SoftBank."
+        },
+        {
+          "file": "nvda/2023-02-24_10-K.txt",
+          "line": 152,
+          "quote": "We recorded an acquisition termination cost of $1.35 billion in fiscal year 2023 reflecting the write-off of the prepayment provided at signing."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Return $3.00 billion to shareholders by the end of fiscal 2020",
+      "topic": "Capital return",
+      "promised_on": "2019-02-21",
+      "due": "End of fiscal 2020 (January 2020)",
+      "verdict": "broken",
+      "explanation": "NVIDIA included $700 million already repurchased in Q4 fiscal 2019 in a $3.00 billion target for the end of fiscal 2020, but in fiscal 2020 it returned only $390 million of dividends and did no repurchases.",
+      "evidence": [
+        {
+          "file": "nvda/2019-02-21_10-K.txt",
+          "line": 501,
+          "quote": "We intend to return $3.00 billion to shareholders by the end of fiscal year 2020, including $700 million of share repurchases we made in the fourth quarter of fiscal year 2019."
+        },
+        {
+          "file": "nvda/2020-02-20_10-K.txt",
+          "line": 1481,
+          "quote": "We did not repurchase any shares during fiscal year 2020."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Break ground on the new Santa Clara headquarters building in fiscal 2014",
+      "topic": "Headquarters construction",
+      "promised_on": "2013-03-12",
+      "due": "Fiscal 2014",
+      "verdict": "late",
+      "explanation": "The fiscal 2014 groundbreaking was postponed; construction was later described as beginning in fiscal 2019 with a fiscal 2022 target, and the building was completed in February 2022.",
+      "evidence": [
+        {
+          "file": "nvda/2013-03-12_10-K.txt",
+          "line": 632,
+          "quote": "In fiscal year 2014, we expect to break ground on a new building for our corporate headquarters campus in Santa Clara to provide for our near-term growth needs."
+        },
+        {
+          "file": "nvda/2014-03-13_10-K.txt",
+          "line": 635,
+          "quote": "As such, we now have the opportunity to delay the start of the new campus building and refine our design to further optimize for functionality and cost."
+        },
+        {
+          "file": "nvda/2019-02-21_10-K.txt",
+          "line": 1268,
+          "quote": "In fiscal year 2019, we began construction on a 750 thousand square foot building on our Santa Clara campus, which is currently targeted for completion in fiscal year 2022."
+        },
+        {
+          "file": "nvda/2022-03-18_10-K.txt",
+          "line": 472,
+          "quote": "We have a new building at our Santa Clara campus which was completed in February 2022."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Ship Grace CPU samples in the first half of fiscal 2024",
+      "topic": "Grace CPU",
+      "promised_on": "2023-02-24",
+      "due": "First half of fiscal 2024",
+      "verdict": "late",
+      "explanation": "NVIDIA later reported that it started shipping the Grace CPU and Grace Hopper Superchips in the third quarter of fiscal 2024, after the promised first half.",
+      "evidence": [
+        {
+          "file": "nvda/2023-02-24_10-K.txt",
+          "line": 170,
+          "quote": "Beyond GPUs, NVIDIA has expanded its data center processor portfolio to include DPUs, currently shipping in the market, and CPUs with samples planned to ship in the first half of fiscal year 2024."
+        },
+        {
+          "file": "nvda/2024-02-21_10-K.txt",
+          "line": 376,
+          "quote": "Additionally, we started shipping our CPU product offerings, the Grace CPU and Grace Hopper Superchips, in the third quarter of fiscal year 2024."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Ship the first next-generation Tegra design wins in Q2 fiscal 2011",
+      "topic": "Tegra product launch",
+      "promised_on": "2010-03-18",
+      "due": "Q2 fiscal 2011",
+      "verdict": "late",
+      "explanation": "NVIDIA said the first next-generation Tegra design wins were expected to ship in Q2 fiscal 2011, but the following 10-K reported that Tegra shipment volumes did not ramp until late Q4 fiscal 2011.",
+      "evidence": [
+        {
+          "file": "nvda/2010-03-18_10-K.txt",
+          "line": 511,
+          "quote": "during the second quarter of fiscal year 2011."
+        },
+        {
+          "file": "nvda/2011-03-16_10-K.txt",
+          "line": 155,
+          "quote": "Tegra shipment volumes began to ramp up late in the fourth quarter of fiscal year 2011 and we expect the momentum to continue into the first quarter of fiscal year 2012, fueled by the production release of Android-based smartphone and tablet products."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Close the Mellanox acquisition in early calendar 2020",
+      "topic": "Mellanox acquisition",
+      "promised_on": "2020-02-20",
+      "due": "Early calendar 2020",
+      "verdict": "late",
+      "explanation": "NVIDIA said it believed the Mellanox purchase would close in the early part of calendar 2020; it completed on April 27, 2020.",
+      "evidence": [
+        {
+          "file": "nvda/2020-02-20_10-K.txt",
+          "line": 1776,
+          "quote": "we believe the acquisition will likely close in the early part of calendar 2020."
+        },
+        {
+          "file": "nvda/2021-02-26_10-K.txt",
+          "line": 1126,
+          "quote": "On April 27, 2020, we completed the acquisition of all outstanding shares of Mellanox for a total purchase consideration of $ 7.13 billion."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Reach mass production of Orin in 2022",
+      "topic": "DRIVE Orin SoC",
+      "promised_on": "2020-02-20",
+      "due": "2022",
+      "verdict": "kept",
+      "explanation": "Orin began shipping in fiscal 2022, the year promised.",
+      "evidence": [
+        {
+          "file": "nvda/2020-02-20_10-K.txt",
+          "line": 1164,
+          "quote": "In fiscal year 2020, we announced our next-generation SoC, Orin, targeting mass production in 2022."
+        },
+        {
+          "file": "nvda/2022-03-18_10-K.txt",
+          "line": 181,
+          "quote": "Our newest system-on-a-chip, or SoC, Orin, which started shipping in fiscal year 2022, enables vehicles to use deep neural networks to process data from multiple cameras and sensors."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Start Rubin production shipments in the second half of fiscal 2027",
+      "topic": "Rubin platform",
+      "promised_on": "2026-02-25",
+      "due": "Second half of fiscal 2027",
+      "verdict": "pending",
+      "explanation": "NVIDIA announced the Rubin platform in fiscal 2026 and expects production shipments in the second half of fiscal 2027; no later document in the corpus settles it.",
+      "evidence": [
+        {
+          "file": "nvda/2026-02-25_10-K.txt",
+          "line": 178,
+          "quote": "In fiscal year 2026, we unveiled the NVIDIA Rubin platform, which is expected to commence production shipments in the second half of fiscal year 2027."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Have IBM begin manufacturing the next-generation GeForce in summer 2003",
+      "topic": "Foundry production",
+      "promised_on": "2003-04-25",
+      "due": "Summer 2003",
+      "verdict": "kept",
+      "explanation": "IBM began manufacturing the next-generation GeForce in July 2003, as promised.",
+      "evidence": [
+        {
+          "file": "nvda/2003-04-25_10-K.txt",
+          "line": 253,
+          "quote": "IBM plans to begin manufacturing the next-generation GeForce graphics processor this summer at IBM\u2019s plant in East Fishkill, New York."
+        },
+        {
+          "file": "nvda/2004-03-29_10-K.txt",
+          "line": 833,
+          "quote": "IBM began manufacturing the next-generation GeForce graphics processor in July 2003 at IBM\u2019s plant in East Fishkill, New York."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Spend $400-$450 million on capital expenditures in fiscal 2009",
+      "topic": "Capital expenditures",
+      "promised_on": "2008-03-21",
+      "due": "Fiscal 2009",
+      "verdict": "kept",
+      "explanation": "Actual capital expenditures were $407.7 million, within the promised range.",
+      "evidence": [
+        {
+          "file": null,
+          "line": 4412,
+          "quote": "We expect to spend approximately $400 million to $450 million for capital expenditures during fiscal year 2009, primarily for property development, leasehold improvements,"
+        },
+        {
+          "file": "nvda/2009-03-13_10-K.txt",
+          "line": 5387,
+          "quote": "$407.7 million cash used for capital expenditures"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "title": "Spend $200-$250 million on capital expenditures in fiscal 2010",
+      "topic": "Capital expenditures",
+      "promised_on": "2009-02-21",
+      "due": "Fiscal 2010",
+      "verdict": "broken",
+      "explanation": "NVIDIA later reported only $77.6 million of capital expenditures in fiscal 2010, far below the promised range.",
+      "evidence": [
+        {
+          "file": "nvda/2009-03-13_10-K.txt",
+          "line": 5637,
+          "quote": "We expect to spend approximately $200 million to $250 million for capital expenditures during fiscal year 2010, primarily for property development, leasehold improvements,"
+        },
+        {
+          "file": "nvda/2010-03-18_10-K.txt",
+          "line": 5010,
+          "quote": "Additionally, we used $77.6 million towards capital expenditures in fiscal year 2010."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Return $1.0 billion to shareholders in fiscal 2015",
+      "topic": "Capital return",
+      "promised_on": "2014-03-13",
+      "due": "Fiscal 2015",
+      "verdict": "kept",
+      "explanation": "NVIDIA returned $1.0 billion through repurchases and dividends in fiscal 2015.",
+      "evidence": [
+        {
+          "file": "nvda/2014-03-13_10-K.txt",
+          "line": 707,
+          "quote": "In November 2013, we announced the intention to return $1.0 billion to shareholders in fiscal year 2015 in the form of share repurchases and cash dividends."
+        },
+        {
+          "file": "nvda/2015-03-12_10-K.txt",
+          "line": 948,
+          "quote": "As a result, we returned $1.0 billion to shareholders during fiscal year 2015 in the form of share repurchases and dividend payments."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Return $1.25 billion to shareholders in fiscal 2018",
+      "topic": "Capital return",
+      "promised_on": "2017-03-16",
+      "due": "Fiscal 2018",
+      "verdict": "kept",
+      "explanation": "NVIDIA returned $1.25 billion in fiscal 2018 through $909 million of repurchases and $341 million of dividends.",
+      "evidence": [
+        {
+          "file": "nvda/2017-03-01_10-K.txt",
+          "line": 579,
+          "quote": "For fiscal year 2018, we intend to return $1.25 billion to our shareholders through ongoing quarterly cash dividends and share repurchases."
+        },
+        {
+          "file": "nvda/2018-02-28_10-K.txt",
+          "line": 855,
+          "quote": "We returned $1.25 billion to shareholders in fiscal year 2018 through a combination of $909 million in share repurchases and $341 million in quarterly cash dividends."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Return $1.25 billion to shareholders in fiscal 2019",
+      "topic": "Capital return",
+      "promised_on": "2018-03-21",
+      "due": "Fiscal 2019",
+      "verdict": "kept",
+      "explanation": "NVIDIA returned $1.95 billion in fiscal 2019, exceeding the $1.25 billion target.",
+      "evidence": [
+        {
+          "file": "nvda/2018-02-28_10-K.txt",
+          "line": 1288,
+          "quote": "For fiscal year 2019, we intend to return $1.25 billion to shareholders through ongoing quarterly cash dividends and share repurchases."
+        },
+        {
+          "file": null,
+          "line": 830,
+          "quote": "During fiscal year 2019, we returned $1.95 billion to shareholders through a combination of $1.58 billion in share repurchases and $371 million in quarterly cash dividends."
+        }
+      ],
+      "verified": false
+    }
+  ]
+}

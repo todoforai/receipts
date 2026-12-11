@@ -1,0 +1,544 @@
+{
+  "usage": {
+    "prompt_tokens": 2595549,
+    "completion_tokens": 53638,
+    "total_tokens": 2649187,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 47789
+    }
+  },
+  "seconds": 1124,
+  "findings": [
+    {
+      "title": "Model 3 production to exceed 5,000/week by end-2017",
+      "topic": "Model 3 production ramp",
+      "promised_on": "2017-08-02",
+      "due": "2017-12-31",
+      "verdict": "late",
+      "explanation": "The 5,000/week run rate was not reached until the end of Q2 2018, roughly two quarters late; Tesla produced 5,031 Model 3s in the final week of that quarter.",
+      "evidence": [
+        {
+          "file": "tsla/2017-08-02_letter_tsla-ex991_90.txt",
+          "line": 26,
+          "quote": "Based on our preparedness at this time, we are confident we can produce just over 1,500 vehicles in Q3, and achieve a run rate of 5,000 vehicles per week by the end of 2017."
+        },
+        {
+          "file": "tsla/2018-07-02_letter_tsla-ex991_6.txt",
+          "line": 8,
+          "quote": "In the last seven days of Q2, Tesla produced 5,031 Model 3 and 1,913 Model S and X vehicles."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "500,000-unit annual build plan by 2018",
+      "topic": "Vehicle production capacity",
+      "promised_on": "2016-05-04",
+      "due": "2018-12-31",
+      "verdict": "late",
+      "explanation": "The 500,000-unit plan was pulled forward to 2018 but was later re-baselined to 2019-2020; Tesla only reported roughly half a million vehicles in 2020.",
+      "evidence": [
+        {
+          "file": "tsla/2016-05-04_letter_d158845dex991.txt",
+          "line": 31,
+          "quote": "advance our 500,000 total unit build plan (combined for Model S, Model X, and Model 3) to 2018, two years earlier than previously planned."
+        },
+        {
+          "file": "tsla/2019-01-30_letter_tsla-ex991_6.txt",
+          "line": 156,
+          "quote": "we are targeting annualized Model 3 output in excess of 500,000 units sometime between Q4 of 2019 and Q2 of 2020."
+        },
+        {
+          "file": "tsla/2021-01-04_letter_tsla-ex991_7.txt",
+          "line": 8,
+          "quote": "In 2020, we produced and delivered half a million vehicles, in line with our most recent guidance."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Model X production to start in late 2013",
+      "topic": "Model X launch",
+      "promised_on": "2012-02-15",
+      "due": "2013-12-31",
+      "verdict": "late",
+      "explanation": "Model X slipped through late-2014 and spring-2015 targets before first deliveries in Q3 2015.",
+      "evidence": [
+        {
+          "file": "tsla/2012-02-15_letter_d299083dex991.txt",
+          "line": 62,
+          "quote": "We plan to start Model X production in late 2013 and ramp to significant customer deliveries in early 2014, with volumes targeted at 10,000-15,000 units per year."
+        },
+        {
+          "file": "tsla/2014-02-19_letter_d676319dex991.txt",
+          "line": 93,
+          "quote": "begin volume deliveries to customers in the spring of 2015"
+        },
+        {
+          "file": "tsla/2015-02-11_letter_d853966dex991.txt",
+          "line": 53,
+          "quote": "Model X development remains on plan for initial customer deliveries starting in Q3."
+        },
+        {
+          "file": "tsla/2015-10-02_letter_d12944dex991.txt",
+          "line": 10,
+          "quote": "This includes our first deliveries of Model X."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Tesla Semi limited-volume production in 2020",
+      "topic": "Tesla Semi program",
+      "promised_on": "2020-01-29",
+      "due": "2020-12-31",
+      "verdict": "late",
+      "explanation": "The Semi was repeatedly pushed from 2020 to 2021, then 2022; volume production began only in 2026.",
+      "evidence": [
+        {
+          "file": "tsla/2020-01-29_letter_tsla-ex991_340.txt",
+          "line": 15,
+          "quote": "We are planning to produce limited volumes of Tesla Semi this year."
+        },
+        {
+          "file": "tsla/2021-01-27_letter_tsla-ex991_99.txt",
+          "line": 62,
+          "quote": "Tesla Semi deliveries will also begin in 2021."
+        },
+        {
+          "file": "tsla/2021-07-26_letter_tsla-ex991_89.txt",
+          "line": 55,
+          "quote": "we have shifted the launch of the Semi truck program to 2022."
+        },
+        {
+          "file": "tsla/2026-10-21_letter_exhibit9914.txt",
+          "line": 14,
+          "quote": "Production has begun for Tesla Semi in Nevada and Optimus in Fremont."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Solar Roof selling and installation to begin in 2016",
+      "topic": "Solar Roof",
+      "promised_on": "2016-10-26",
+      "due": "2016-12-31",
+      "verdict": "late",
+      "explanation": "Solar Roof was re-promised for 2017 and was still being ramped in 2019 and beyond; installations eventually occurred but years after the first promise.",
+      "evidence": [
+        {
+          "file": "tsla/2017-02-22_letter_d322970dex991.txt",
+          "line": 73,
+          "quote": "At the same event, we also revealed our solar roof, which we plan to begin selling and installing later this year."
+        },
+        {
+          "file": "tsla/2017-02-22_letter_d322970dex991.txt",
+          "line": 73,
+          "quote": "we also revealed our solar roof, which we plan to begin selling and installing later this year."
+        },
+        {
+          "file": null,
+          "line": 39,
+          "quote": "We plan to ramp up the production of Solar Roof with significantly improved manufacturing capabilities during 2019."
+        }
+      ],
+      "verified": false
+    },
+    {
+      "title": "Model Y deliveries from Berlin and Texas in 2021",
+      "topic": "New factory ramps",
+      "promised_on": "2021-01-27",
+      "due": "2021-12-31",
+      "verdict": "late",
+      "explanation": "Both factories started deliveries in 2022, not 2021: Berlin in March 2022 and Texas in April 2022.",
+      "evidence": [
+        {
+          "file": "tsla/2021-01-27_letter_tsla-ex991_99.txt",
+          "line": 62,
+          "quote": "We are currently building Model Y capacity at Gigafactory Berlin and Gigafactory Texas and remain on track to start deliveries from each location in 2021."
+        },
+        {
+          "file": "tsla/2022-04-20_letter_tsla-ex991_151.txt",
+          "line": 11,
+          "quote": "Production & Deliveries started from Gigafactory Berlin in March 2022"
+        },
+        {
+          "file": "tsla/2022-04-20_letter_tsla-ex991_151.txt",
+          "line": 12,
+          "quote": "Production & Deliveries started from Gigafactory Texas in April 2022"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Model 3 base price of $35,000",
+      "topic": "Model 3 pricing",
+      "promised_on": "2016-05-04",
+      "due": "2017-11-30",
+      "verdict": "late",
+      "explanation": "The $35,000 Standard Range version was only introduced in 2019, after Tesla had re-promised availability in November 2017.",
+      "evidence": [
+        {
+          "file": "tsla/2016-05-04_letter_d158845dex991.txt",
+          "line": 36,
+          "quote": "with a base price of $35,000, before any incentives, with a range of at least 215 miles on a single charge, and with strong gross margins."
+        },
+        {
+          "file": "tsla/2017-08-02_letter_tsla-ex991_90.txt",
+          "line": 22,
+          "quote": "The standard Model 3, starting at $35,000 with 220 miles of range and a 0-60 mph time of 5.6 seconds, should be available in the U.S. in November."
+        },
+        {
+          "file": "tsla/2019-04-24_letter_tsla-ex991_6.txt",
+          "line": 22,
+          "quote": "Since introduction of Model 3 Standard Range and Standard Range Plus, 69% of trade-ins were non-premium vehicles, indicating that Model 3 is demonstrating appeal beyond the premium segment."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "2020 vehicle deliveries to comfortably exceed 500,000",
+      "topic": "Vehicle deliveries",
+      "promised_on": "2020-01-29",
+      "due": "2020-12-31",
+      "verdict": "broken",
+      "explanation": "Tesla delivered 499,550 vehicles in 2020, just below 500,000 and not 'comfortably' above it.",
+      "evidence": [
+        {
+          "file": "tsla/2020-01-29_letter_tsla-ex991_340.txt",
+          "line": 15,
+          "quote": "For full year 2020, vehicle deliveries should comfortably exceed 500,000 units."
+        },
+        {
+          "file": "tsla/2021-01-04_letter_tsla-ex991_7.txt",
+          "line": 8,
+          "quote": "In 2020, we produced and delivered half a million vehicles, in line with our most recent guidance."
+        },
+        {
+          "file": "tsla/2021-01-04_letter_tsla-ex991_7.txt",
+          "line": 37,
+          "quote": "499,550"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Vehicle business to return to growth in 2025",
+      "topic": "Vehicle deliveries",
+      "promised_on": "2025-01-29",
+      "due": "2025-12-31",
+      "verdict": "broken",
+      "explanation": "2025 deliveries fell to about 1.64 million from 1.79 million in 2024, so the business did not return to growth.",
+      "evidence": [
+        {
+          "file": "tsla/2025-01-29_letter_exhibit991.txt",
+          "line": 17,
+          "quote": "we expect the vehicle business to return to growth in 2025."
+        },
+        {
+          "file": "tsla/2026-01-29_10-K.txt",
+          "line": 504,
+          "quote": "In 2025, we produced approximately 1.66 million consumer vehicles and delivered approximately 1.64 million consumer vehicles."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "2025 capital expenditures to exceed $11 billion",
+      "topic": "Capital expenditures",
+      "promised_on": "2025-01-30",
+      "due": "2025-12-31",
+      "verdict": "broken",
+      "explanation": "Capital expenditures were $8.53 billion in 2025, below both the $11 billion target and 2024 spending.",
+      "evidence": [
+        {
+          "file": "tsla/2025-01-30_10-K.txt",
+          "line": 556,
+          "quote": "we currently expect our capital expenditures to exceed $11.00 billion in 2025 and in each of the following two fiscal years."
+        },
+        {
+          "file": "tsla/2026-01-29_10-K.txt",
+          "line": 682,
+          "quote": "capital expenditures, which were $8.53 billion and $11.34 billion for the years ended December 31, 2025 and 2024, respectively"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "2015 deliveries of about 55,000",
+      "topic": "Vehicle deliveries",
+      "promised_on": "2015-02-11",
+      "due": "2015-12-31",
+      "verdict": "broken",
+      "explanation": "Tesla delivered 50,580 vehicles in 2015, missing the 55,000 target.",
+      "evidence": [
+        {
+          "file": "tsla/2015-02-11_letter_d853966dex991.txt",
+          "line": 98,
+          "quote": "In 2015, we expect to deliver about 55,000 Model S and X vehicles, representing more than a 70% increase over 2014 deliveries."
+        },
+        {
+          "file": "tsla/2016-01-04_letter_d106308dex991.txt",
+          "line": 7,
+          "quote": "TESLA DELIVERS 17,400 VEHICLES IN Q4 2015; TOTAL 2015 DELIVERIES WERE 50,580"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "2016 deliveries of 80,000-90,000",
+      "topic": "Vehicle deliveries",
+      "promised_on": "2016-02-10",
+      "due": "2016-12-31",
+      "verdict": "broken",
+      "explanation": "Tesla delivered about 76,230 vehicles in 2016, below the 80,000-90,000 range.",
+      "evidence": [
+        {
+          "file": "tsla/2016-02-24_10-K.txt",
+          "line": 102,
+          "quote": "we plan to deliver 80,000 to 90,000 new Model S and Model X vehicles in 2016."
+        },
+        {
+          "file": "tsla/2017-01-03_letter_tsla-ex991_6.txt",
+          "line": 9,
+          "quote": "total 2016 deliveries were approximately 76,230."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Model S launch in 2012",
+      "topic": "Model S launch",
+      "promised_on": "2010-08-04",
+      "due": "2012-12-31",
+      "verdict": "kept",
+      "explanation": "Model S deliveries began in June 2012, ahead of the announced July schedule.",
+      "evidence": [
+        {
+          "file": "tsla/2010-08-04_letter_dex991.txt",
+          "line": 11,
+          "quote": "Model S Development on Track for 2012 Launch"
+        },
+        {
+          "file": "tsla/2012-05-09_letter_d344520dex991.txt",
+          "line": 9,
+          "quote": "\u2022 Model S deliveries to start ahead of schedule in June"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Annual production rate of about 20,000 Model S",
+      "topic": "Model S volume",
+      "promised_on": "2011-03-03",
+      "due": "2013-12-31",
+      "verdict": "kept",
+      "explanation": "Tesla delivered 22,477 vehicles in 2013, above the 20,000 annual target while Model S was the only production vehicle.",
+      "evidence": [
+        {
+          "file": "tsla/2011-03-03_10-K.txt",
+          "line": 190,
+          "quote": "target an annual production rate of up to approximately 20,000 cars per year from our planned manufacturing facility in Fremont, California."
+        },
+        {
+          "file": "tsla/2014-02-19_letter_d676319dex991.txt",
+          "line": 23,
+          "quote": "we delivered 22,477 vehicles"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Model Y production by summer 2020",
+      "topic": "Model Y launch",
+      "promised_on": "2019-10-23",
+      "due": "2020-09-30",
+      "verdict": "kept",
+      "explanation": "Model Y production started in January 2020 and deliveries began in March 2020, ahead of the summer target.",
+      "evidence": [
+        {
+          "file": "tsla/2019-10-23_letter_tsla-ex991_154.txt",
+          "line": 8,
+          "quote": "Model Y ahead of schedule, production expected by summer 2020"
+        },
+        {
+          "file": "tsla/2020-04-02_letter_tsla-ex991_6.txt",
+          "line": 24,
+          "quote": "Model Y production started in January and deliveries began in March, significantly ahead of schedule."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Cybertruck initial production in 2023",
+      "topic": "Cybertruck launch",
+      "promised_on": "2023-07-19",
+      "due": "2023-12-31",
+      "verdict": "kept",
+      "explanation": "Tesla began Cybertruck deliveries in November 2023.",
+      "evidence": [
+        {
+          "file": "tsla/2023-07-19_letter_tsla-ex99_1.txt",
+          "line": 14,
+          "quote": "Cybertruck remains on track to begin initial production later this year at Gigafactory Texas."
+        },
+        {
+          "file": null,
+          "line": 13,
+          "quote": "CYBERTRUCK DELIVERIES BEGIN IN NOVEMBER 2023"
+        }
+      ],
+      "verified": false
+    },
+    {
+      "title": "Energy storage sales to at least triple in 2018",
+      "topic": "Energy storage deployments",
+      "promised_on": "2018-02-07",
+      "due": "2018-12-31",
+      "verdict": "kept",
+      "explanation": "Storage deployments rose from 358 MWh in 2017 to 1.04 GWh in 2018, nearly tripling as promised.",
+      "evidence": [
+        {
+          "file": "tsla/2018-02-07_letter_tsla-ex991_8.txt",
+          "line": 192,
+          "quote": "We expect energy storage products to experience significant growth, with our aim to at least triple our sales this year."
+        },
+        {
+          "file": "tsla/2019-01-30_letter_tsla-ex991_6.txt",
+          "line": 35,
+          "quote": "In 2018, we deployed 1.04 GWh of energy storage, nearly tripling our energy storage deployments compared to 358 MWh deployed in 2017."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "FSD Beta to all U.S. FSD customers by end-2022",
+      "topic": "Full Self-Driving software",
+      "promised_on": "2022-04-20",
+      "due": "2022-12-31",
+      "verdict": "kept",
+      "explanation": "Tesla's Q4 2022 filing confirms wide release of FSD Beta in the U.S. and Canada during the period.",
+      "evidence": [
+        {
+          "file": "tsla/2022-04-20_letter_tsla-ex991_151.txt",
+          "line": 44,
+          "quote": "We are aiming to release FSD Beta to all U.S. FSD customers before the end of this year."
+        },
+        {
+          "file": "tsla/2023-01-25_letter_tsla-ex991_127.txt",
+          "line": 16,
+          "quote": "(2) This pertains to wide release of FSD Beta in the US and Canada during the period."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "2019 deliveries of 360,000-400,000",
+      "topic": "Vehicle deliveries",
+      "promised_on": "2019-01-30",
+      "due": "2019-12-31",
+      "verdict": "kept",
+      "explanation": "Tesla delivered about 367,500 vehicles in 2019, within the guided range.",
+      "evidence": [
+        {
+          "file": "tsla/2019-01-30_letter_tsla-ex991_6.txt",
+          "line": 164,
+          "quote": "In total, we are expecting to deliver 360,000 to 400,000 vehicles in 2019, representing a growth of approximately 45% to 65% compared to 2018."
+        },
+        {
+          "file": "tsla/2020-01-03_letter_tsla-ex991_24.txt",
+          "line": 8,
+          "quote": "In 2019, we delivered approximately 367,500 vehicles, 50% more than the previous year and in line with our full year guidance."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "2018 Model S/X deliveries of about 100,000",
+      "topic": "Model S/X volume",
+      "promised_on": "2018-02-07",
+      "due": "2018-12-31",
+      "verdict": "kept",
+      "explanation": "Tesla delivered 99,394 Model S and Model X vehicles in 2018, essentially the 100,000 target.",
+      "evidence": [
+        {
+          "file": null,
+          "line": 191,
+          "quote": "We expect Model S and Model X deliveries to be approximately 100,000 in total in 2018, constrained by the supply of cells with the 18650 form factor used in those vehicles."
+        },
+        {
+          "file": "tsla/2019-01-02_letter_tsla-ex991_6.txt",
+          "line": 15,
+          "quote": "In 2018, we delivered a total of 245,240 vehicles: 145,846 Model 3 and 99,394 Model S and X."
+        }
+      ],
+      "verified": false
+    },
+    {
+      "title": "2023 volume target of around 1.8 million vehicles",
+      "topic": "Vehicle deliveries",
+      "promised_on": "2023-10-02",
+      "due": "2023-12-31",
+      "verdict": "kept",
+      "explanation": "Tesla delivered 1.81 million vehicles in 2023.",
+      "evidence": [
+        {
+          "file": "tsla/2023-10-02_letter_tsla-ex99_1.txt",
+          "line": 8,
+          "quote": "Our 2023 volume target of around 1.8 million vehicles remains unchanged."
+        },
+        {
+          "file": "tsla/2024-01-02_letter_tsla-ex99_1.txt",
+          "line": 8,
+          "quote": "In 2023, vehicle deliveries grew 38% YoY to 1.81 million while production grew 35% YoY to 1.85 million."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Cybercab volume production starting in 2026",
+      "topic": "Robotaxi / Cybercab",
+      "promised_on": "2025-10-22",
+      "due": "2026-12-31",
+      "verdict": "pending",
+      "explanation": "Cybercab production and initial Robotaxi fleet deployment began in 2026, but the corpus does not yet confirm the full volume-production target; the 2026 deadline has not closed.",
+      "evidence": [
+        {
+          "file": "tsla/2025-10-22_letter_exhibit991.txt",
+          "line": 15,
+          "quote": "Cybercab, Tesla Semi and Megapack 3 are on schedule for volume production starting in 2026."
+        },
+        {
+          "file": "tsla/2026-07-22_letter_exhibit991.txt",
+          "line": 8,
+          "quote": "Began production of Cybercab"
+        },
+        {
+          "file": "tsla/2026-10-21_letter_exhibit9914.txt",
+          "line": 8,
+          "quote": "Launched Cybercab into the Robotaxi fleet in Austin"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "2026 capital expenditures in excess of $20 billion",
+      "topic": "Capital expenditures",
+      "promised_on": "2026-01-29",
+      "due": "2026-12-31",
+      "verdict": "pending",
+      "explanation": "The 2026 capital-spending target is still in progress; no full-year 2026 result is in the corpus yet.",
+      "evidence": [
+        {
+          "file": "tsla/2026-01-29_10-K.txt",
+          "line": 522,
+          "quote": "We currently expect our capital expenditures to be in excess of $20 billion in 2026"
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

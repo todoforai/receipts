@@ -1,0 +1,278 @@
+{
+  "usage": {
+    "prompt_tokens": 1675274,
+    "completion_tokens": 43317,
+    "total_tokens": 1718591,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 40177
+    }
+  },
+  "seconds": 740,
+  "findings": [
+    {
+      "title": "Non-voting Class C stock dividend (two shares per share)",
+      "topic": "capital structure",
+      "promised_on": "2016-04-27",
+      "due": "after the June 2016 stockholder vote (record date to be set by the board)",
+      "verdict": "late",
+      "explanation": "The 2016 proposal was approved by stockholders but abandoned in September 2017 after litigation; a Class C non-voting dividend was finally announced in October 2026 (effective January 2027), but at half the ratio - one Class C share per share instead of two.",
+      "evidence": [
+        {
+          "file": "meta/2016-04-27_letter_fb-3312016xex992.txt",
+          "line": 24,
+          "quote": "For each outstanding Class A and Class B share held by our stockholders, Facebook intends to issue two new Class C shares as a one-time stock dividend."
+        },
+        {
+          "file": "meta/2018-02-01_10-K.txt",
+          "line": 3732,
+          "quote": "In September 2017, our board of directors decided to abandon the proposal to create a new class of non-voting capital stock (Class C capital stock) and the intention to issue a dividend of two shares of Class C capital stock for each outstanding share of Class A and Class B common stock (the Reclassification)."
+        },
+        {
+          "file": "meta/2026-10-21_letter_meta-09302026xexhibit991.txt",
+          "line": 59,
+          "quote": "The Board has also declared a one-time stock dividend of one share of Class C common stock for each outstanding share of Class A common stock and Class B common stock"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Headcount at end of 2023 to be roughly flat versus Q3 2022",
+      "topic": "headcount / restructuring",
+      "promised_on": "2022-10-26",
+      "due": "2023-12-31",
+      "verdict": "broken",
+      "explanation": "Meta said end-2023 headcount would be about the same as in Q3 2022 (87,314 people). After two rounds of layoffs it ended 2023 at 67,317, about 20,000 lower.",
+      "evidence": [
+        {
+          "file": "meta/2022-10-26_letter_meta09302022-exhibit991.txt",
+          "line": 36,
+          "quote": "As a result, we expect headcount at the end of 2023 will be approximately in-line with third quarter 2022 levels."
+        },
+        {
+          "file": "meta/2024-02-01_letter_meta-12312023xexhibit991.txt",
+          "line": 32,
+          "quote": "Headcount was 67,317 as of December 31, 2023, a decrease of 22% year-over-year."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Reality Labs investment to cut 2021 operating profit by ~$10 billion",
+      "topic": "Reality Labs / metaverse",
+      "promised_on": "2021-10-25",
+      "due": "2021-12-31",
+      "verdict": "kept",
+      "explanation": "Reality Labs' 2021 operating loss came in at $10.19 billion, and the following 10-K confirmed the ~$10 billion hit to operating profit while saying investments would increase.",
+      "evidence": [
+        {
+          "file": "meta/2021-10-25_letter_fb-09302021xexhibit991.txt",
+          "line": 38,
+          "quote": "We expect our investment in Facebook Reality Labs to reduce our overall operating profit in 2021 by approximately $10 billion."
+        },
+        {
+          "file": "meta/2022-02-03_10-K.txt",
+          "line": 427,
+          "quote": "For example, our investments in Reality Labs reduced our 2021 overall operating profit by approximately $10 billion, and we expect our investments to increase in future periods."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Break out Reality Labs as a separate reporting segment from Q4 2021",
+      "topic": "segment reporting",
+      "promised_on": "2021-10-25",
+      "due": "2021 Q4 results (February 2022)",
+      "verdict": "kept",
+      "explanation": "The Q4 2021 report duly presented Family of Apps and Reality Labs as two reportable segments, and they have been reported that way ever since.",
+      "evidence": [
+        {
+          "file": "meta/2021-10-25_letter_fb-09302021xexhibit991.txt",
+          "line": 37,
+          "quote": "Starting with our results for the fourth quarter of 2021, we plan to break out Facebook Reality Labs, or FRL, as a separate reporting segment."
+        },
+        {
+          "file": "meta/2022-02-02_letter_fb-12312021xexhibit991.txt",
+          "line": 32,
+          "quote": "Beginning in the fourth quarter of 2021, we report our financial results based on two reportable segments:"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Replace DAU/MAU/ARPU with Family metrics as key metrics",
+      "topic": "metrics",
+      "promised_on": "2022-02-03",
+      "due": "open-ended (\"over time\")",
+      "verdict": "kept",
+      "explanation": "From the Q1 2024 report onward Meta stopped reporting DAUs, MAUs, ARPU and MAP in its periodic reports and reports DAP/ARPP instead, as promised.",
+      "evidence": [
+        {
+          "file": "meta/2022-02-03_10-K.txt",
+          "line": 139,
+          "quote": "over time we intend to report our Family metrics as key metrics in place of DAUs, MAUs, and ARPU in our periodic reports filed with the Securities and Exchange Commission."
+        },
+        {
+          "file": "meta/2024-02-02_10-K.txt",
+          "line": 145,
+          "quote": "Beginning with our Quarterly Report on Form 10-Q to be filed for the first quarter of 2024, we will no longer report DAUs, MAUs, ARPU, and MAP in our periodic reports filed with the Securities and Exchange Commission, but will continue reporting DAP and ARPP (calculated based on DAP)."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Ticker symbol change from FB to META in the first half of 2022",
+      "topic": "brand / ticker",
+      "promised_on": "2022-02-02",
+      "due": "2022-06-30",
+      "verdict": "kept",
+      "explanation": "The Class A shares began trading as META on June 9, 2022, inside the promised first half of 2022.",
+      "evidence": [
+        {
+          "file": "meta/2022-02-02_letter_fb-12312021xexhibit991.txt",
+          "line": 64,
+          "quote": "Meta's Class A common stock is expected to begin trading on NASDAQ under the ticker symbol 'META' in the first half of 2022."
+        },
+        {
+          "file": "meta/2023-02-02_10-K.txt",
+          "line": 684,
+          "quote": "On June 9, 2022, Meta's Class A common stock began trading on the Nasdaq Global Select Market under the ticker symbol 'META'."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Lulea, Sweden data center operational in the first half of 2013",
+      "topic": "data centers / infrastructure",
+      "promised_on": "2013-02-01",
+      "due": "2013-06-30",
+      "verdict": "kept",
+      "explanation": "The Swedish data center began serving live traffic by the Q2 2013 report (announced July 24, 2013), roughly on the promised schedule.",
+      "evidence": [
+        {
+          "file": "meta/2013-02-01_10-K.txt",
+          "line": 294,
+          "quote": "which is expected to be operational in the first half of 2013"
+        },
+        {
+          "file": "meta/2013-07-24_letter_ex991.txt",
+          "line": 124,
+          "quote": "Facebook's data center in Lule\u00e5, Sweden, began serving live user traffic around the world using Facebook's Open Compute Project designs and renewable energy."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Obtain regulatory payment licenses in Europe",
+      "topic": "payments",
+      "promised_on": "2016-01-28",
+      "due": "unspecified",
+      "verdict": "kept",
+      "explanation": "A year later Meta reported it had obtained an Electronic Money (E-Money) license for the European Economic Area, in addition to its U.S. money transmitter licenses.",
+      "evidence": [
+        {
+          "file": "meta/2015-01-29_10-K.txt",
+          "line": 190,
+          "quote": "we have received certain money transmitter licenses in the United States and are applying for, or expect to apply for, certain regulatory licenses in Europe"
+        },
+        {
+          "file": "meta/2017-02-03_10-K.txt",
+          "line": 193,
+          "quote": "we have received certain money transmitter licenses in the United States and an Electronic Money (E-Money) license that allows us to conduct certain regulated payment activities in the participating member countries of the European Economic Area"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Quarterly cash dividend going forward",
+      "topic": "capital return",
+      "promised_on": "2024-02-01",
+      "due": "ongoing from Q1 2024",
+      "verdict": "kept",
+      "explanation": "Meta has paid a dividend every quarter since March 2024 and raised it by 5% to $0.525 per share in the first quarter of 2025.",
+      "evidence": [
+        {
+          "file": "meta/2024-02-01_letter_meta-12312023xexhibit991.txt",
+          "line": 35,
+          "quote": "We intend to pay a cash dividend on a quarterly basis going forward, subject to market conditions and approval by our board of directors."
+        },
+        {
+          "file": "meta/2026-01-29_10-K.txt",
+          "line": 1058,
+          "quote": "Beginning in the first quarter of 2025, we increased our quarterly cash dividends from $0.50 to $0.525 per share of Class A and Class B common stock."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "2026 capital expenditures of $115-135 billion",
+      "topic": "capital expenditures",
+      "promised_on": "2026-01-28",
+      "due": "2026-12-31",
+      "verdict": "pending",
+      "explanation": "The range was raised three times during 2026 - to $125-145B, then $130-145B, then $135-145B - so the original range will be exceeded; the year had not ended when the last document was filed.",
+      "evidence": [
+        {
+          "file": "meta/2026-01-28_letter_meta-12312025xexhibit991.txt",
+          "line": 45,
+          "quote": "We anticipate 2026 capital expenditures, including principal payments on finance leases, to be in the range of $115-135 billion, with year-over-year growth driven by increased investment to support our Meta Superintelligence Labs efforts and core business."
+        },
+        {
+          "file": "meta/2026-04-29_letter_meta-03312026xexhibit991.txt",
+          "line": 44,
+          "quote": "We anticipate 2026 capital expenditures, including principal payments on finance leases, to be in the range of $125-145 billion, increased from our prior range of $115-135 billion."
+        },
+        {
+          "file": "meta/2026-10-21_letter_meta-09302026xexhibit991.txt",
+          "line": 45,
+          "quote": "We anticipate 2026 capital expenditures, including principal payments on finance leases, to be in the range of $135-145 billion, narrowed from our prior outlook of $130-145 billion."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Close the Instagram acquisition",
+      "topic": "M&A",
+      "promised_on": "2012-07-26",
+      "due": "2012",
+      "verdict": "kept",
+      "explanation": "The deal announced in the Q2 2012 report was closed and reported in the Q3 2012 report (August 2012).",
+      "evidence": [
+        {
+          "file": "meta/2012-07-26_letter_d385430dex991.txt",
+          "line": 91,
+          "quote": "Announced proposed acquisition of Instagram, a popular photo-sharing app."
+        },
+        {
+          "file": null,
+          "line": 102,
+          "quote": "Closed Instagram acquisition."
+        }
+      ],
+      "verified": false
+    },
+    {
+      "title": "Disclose duplicate and false account estimates annually",
+      "topic": "metrics disclosure",
+      "promised_on": "2018-02-01",
+      "due": "annual, starting with the next 10-K",
+      "verdict": "kept",
+      "explanation": "Meta has published estimated percentages of duplicate and false accounts in its annual reports, e.g. 11% duplicate and 5% false accounts for Q4 2020.",
+      "evidence": [
+        {
+          "file": "meta/2018-02-01_10-K.txt",
+          "line": 148,
+          "quote": "We intend to disclose our estimates of the number of duplicate and false accounts among our MAUs on an annual basis."
+        },
+        {
+          "file": "meta/2021-01-28_10-K.txt",
+          "line": 141,
+          "quote": "In the fourth quarter of 2020, we estimated that duplicate accounts may have represented approximately 11% of our worldwide MAUs."
+        }
+      ],
+      "verified": true
+    }
+  ]
+}

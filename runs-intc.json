@@ -1,0 +1,294 @@
+{
+  "usage": {
+    "prompt_tokens": 3164867,
+    "completion_tokens": 45182,
+    "total_tokens": 3210049,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 41958
+    }
+  },
+  "seconds": 938,
+  "findings": [
+    {
+      "title": "14nm process promised for 2013, shipped in 2014",
+      "topic": "process technology",
+      "promised_on": "2012-02-23",
+      "due": "2013",
+      "verdict": "late",
+      "explanation": "Intel said it expected to begin 14nm manufacturing in 2013, later re-promised Q1 2014, and the 2015 report confirms 14nm products were first manufactured in 2014.",
+      "evidence": [
+        {
+          "file": "intc/2012-02-23_10-K.txt",
+          "line": 408,
+          "quote": "We are currently developing 14nm process technology, our next-generation process technology, and expect to begin manufacturing products using that technology in 2013."
+        },
+        {
+          "file": "intc/2014-02-14_10-K.txt",
+          "line": 291,
+          "quote": "We expect to begin manufacturing products using our 14nm process technology in Q1 2014."
+        },
+        {
+          "file": "intc/2015-02-13_10-K.txt",
+          "line": 291,
+          "quote": "In 2014, we began manufacturing our 5th generation Intel Core processor family using our 14nm process technology."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "First 7nm-based data center GPU promised for end of 2021, shipped Q4 2022",
+      "topic": "product launch",
+      "promised_on": "2022-01-27",
+      "due": "end of 2021",
+      "verdict": "late",
+      "explanation": "The 2021 report said Intel was on track to deliver its first 7nm-based product, a data center discrete GPU, at the end of 2021; the next report shows the Data Center GPU Max Series (Ponte Vecchio) was introduced in Q4 2022.",
+      "evidence": [
+        {
+          "file": null,
+          "line": 2794,
+          "quote": "We are on track to deliver our first 7nm-based product, a data center-focused discrete GPU, at the end of 2021."
+        },
+        {
+          "file": null,
+          "line": 819,
+          "quote": "In Q4 2022, we also introduced the Intel Max Series product family with two leading-edge products for high-performance computing and AI: Intel Xeon CPU Max Series (also known as Sapphire Rapids HBM) and Intel Data Center GPU Max Series (also known as Ponte Vecchio)."
+        }
+      ],
+      "verified": false
+    },
+    {
+      "title": "Tower Semiconductor acquisition targeted for H1 2023, terminated with a $353M fee",
+      "topic": "acquisition",
+      "promised_on": "2023-01-27",
+      "due": "first half of 2023",
+      "verdict": "broken",
+      "explanation": "Intel expected Tower to close in Q1 2023 or, failing that, the first half of 2023, but later disclosed that the parties agreed to terminate the deal after failing to obtain regulatory approvals in time, and Intel paid a $353 million termination fee.",
+      "evidence": [
+        {
+          "file": "intc/2023-01-27_10-K.txt",
+          "line": 137,
+          "quote": "While we continue to work to close within the first quarter of 2023, the transaction may close in the first half of 2023, subject to certain regulatory approvals and customary closing conditions."
+        },
+        {
+          "file": "intc/2024-01-26_10-K.txt",
+          "line": 772,
+          "quote": "we mutually agreed with Tower to terminate the acquisition agreement that was entered into during 2022 and, as a result, we paid a $353 million termination fee to Tower in accordance with the terms of the agreement ."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "NAND memory business divestiture to SK hynix in two closings",
+      "topic": "divestiture",
+      "promised_on": "2022-01-27",
+      "due": "second closing no earlier than March 2025",
+      "verdict": "kept",
+      "explanation": "After the first closing on December 29, 2021, Intel said the remaining $2 billion would come at the second closing no earlier than March 2025; the 2025 report confirms the second phase closed on March 27, 2025.",
+      "evidence": [
+        {
+          "file": "intc/2022-01-27_10-K.txt",
+          "line": 1885,
+          "quote": "At first closing, SK hynix paid $ 7.0 billion of consideration, with the remaining $ 2.0 billion to be received at the second closing of the transaction, expected to be no earlier than March 2025."
+        },
+        {
+          "file": "intc/2026-01-23_10-K.txt",
+          "line": 1879,
+          "quote": "On March 27, 2025, we closed the second phase of the transaction."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "0.13-micron production volumes promised for second half of 2001",
+      "topic": "process technology",
+      "promised_on": "2001-03-13",
+      "due": "second half of 2001",
+      "verdict": "kept",
+      "explanation": "The next annual report confirms Intel began converting microprocessor manufacturing from 0.18-micron to 0.13-micron in 2001, with 0.13-micron products shipping by early 2002.",
+      "evidence": [
+        {
+          "file": "intc/2001-03-13_10-K.txt",
+          "line": 358,
+          "quote": "We expect to begin manufacturing our first product using 0.13-micron process technology in production volumes in the second half of 2001, enabling us to continue to deliver new generations of high-performance microprocessors."
+        },
+        {
+          "file": "intc/2002-03-13_10-K.txt",
+          "line": 132,
+          "quote": "In 2001, we began converting our microprocessor manufacturing from the 0.18-micron process technology to the 0.13-micron process technology."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "65nm manufacturing promised for 2005",
+      "topic": "process technology",
+      "promised_on": "2004-02-23",
+      "due": "2005",
+      "verdict": "kept",
+      "explanation": "The 2006 annual report states that Intel began manufacturing microprocessors on 65nm process technology in 2005.",
+      "evidence": [
+        {
+          "file": "intc/2005-02-22_10-K.txt",
+          "line": 452,
+          "quote": "Our 65-nanometer process technology is currently in development, and we expect to begin manufacturing products using 65-nanometer process technology in 2005."
+        },
+        {
+          "file": "intc/2006-02-27_10-K.txt",
+          "line": 1067,
+          "quote": "In 2005, we began manufacturing microprocessors on our 65-nanometer process technology, the next generation beyond our 90-nanometer process technology."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "First dual-core processors promised for 2005",
+      "topic": "product launch",
+      "promised_on": "2004-02-23",
+      "due": "2005",
+      "verdict": "kept",
+      "explanation": "The 2006 annual report confirms dual-core microprocessors such as the Intel Core Duo and Pentium D were already being offered.",
+      "evidence": [
+        {
+          "file": null,
+          "line": 1575,
+          "quote": "We expect to introduce our first dual-core processors in 2005, as we continue to focus on enabling more capabilities, performance, and flexibility for users beyond processor speed."
+        },
+        {
+          "file": "intc/2006-02-27_10-K.txt",
+          "line": 289,
+          "quote": "Recently, we have started offering dual-core microprocessors, such as the Intel \u00ae Core tm Duo processor and the Intel Pentium \u00ae D processor, which contain two processor cores and deliver more capabilities in the form of higher system throughput and simultaneous management of activities while balancing power requirements."
+        }
+      ],
+      "verified": false
+    },
+    {
+      "title": "45nm manufacturing promised for 2007",
+      "topic": "process technology",
+      "promised_on": "2006-02-27",
+      "due": "2007",
+      "verdict": "kept",
+      "explanation": "The 2008 annual report confirms Intel started manufacturing microprocessors on 45nm process technology in 2007.",
+      "evidence": [
+        {
+          "file": "intc/2007-02-26_10-K.txt",
+          "line": 1257,
+          "quote": "We have completed development of our 45-nanometer process technology, and we expect to begin manufacturing products using our 45-nanometer process technology in the second half of 2007."
+        },
+        {
+          "file": "intc/2008-02-20_10-K.txt",
+          "line": 876,
+          "quote": "In 2007, we started manufacturing microprocessors using our new 45nm process technology, which enables higher and more energy-efficient processor performance."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "32nm manufacturing promised for 2009",
+      "topic": "process technology",
+      "promised_on": "2008-02-20",
+      "due": "2009",
+      "verdict": "kept",
+      "explanation": "The 2010 annual report states Intel started manufacturing microprocessors on 32nm process technology in 2009.",
+      "evidence": [
+        {
+          "file": "intc/2008-02-20_10-K.txt",
+          "line": 994,
+          "quote": "We are currently developing 32nm process technology, our next-generation process technology, and expect to begin manufacturing products using that technology in 2009."
+        },
+        {
+          "file": "intc/2010-02-22_10-K.txt",
+          "line": 1026,
+          "quote": "In 2009, we started manufacturing microprocessors using our new 32nm second-generation Hi-k metal gate silicon process technology, and we expect to introduce a new microarchitecture using our 32nm process technology in 2010."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "22nm manufacturing promised for second half of 2011",
+      "topic": "process technology",
+      "promised_on": "2010-02-22",
+      "due": "second half of 2011",
+      "verdict": "kept",
+      "explanation": "The 2012 annual report confirms Intel began manufacturing microprocessors on 22nm process technology in the second half of 2011.",
+      "evidence": [
+        {
+          "file": "intc/2011-02-18_10-K.txt",
+          "line": 746,
+          "quote": "We are currently developing 22nm process technology, our next-generation process technology, and expect to begin manufacturing products using that technology in the second half of 2011."
+        },
+        {
+          "file": "intc/2012-02-23_10-K.txt",
+          "line": 379,
+          "quote": "In the second half of 2011, we began manufacturing microprocessors using our 22nm process technology."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "Intel Xeon products promised for 2001",
+      "topic": "product launch",
+      "promised_on": "2001-03-13",
+      "due": "2001",
+      "verdict": "kept",
+      "explanation": "The next annual report confirms the first generation of Intel Xeon processors was introduced in May 2001.",
+      "evidence": [
+        {
+          "file": "intc/2001-03-13_10-K.txt",
+          "line": 165,
+          "quote": "We expect to introduce products under the Intel Xeon name in 2001."
+        },
+        {
+          "file": "intc/2002-03-13_10-K.txt",
+          "line": 174,
+          "quote": "In May 2001, we introduced the first generation of Intel Xeon processors based on the Intel NetBurst microarchitecture, running at speeds of up to 1.7 GHz."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "300mm wafer production promised to start in 2002",
+      "topic": "manufacturing",
+      "promised_on": "2001-03-13",
+      "due": "2002",
+      "verdict": "kept",
+      "explanation": "A later annual report confirms the conversion from 200mm to 300mm wafers began in 2002 and continued in 2003.",
+      "evidence": [
+        {
+          "file": "intc/2001-03-13_10-K.txt",
+          "line": 365,
+          "quote": "We plan to start production using 300mm wafers in 2002."
+        },
+        {
+          "file": "intc/2004-02-23_10-K.txt",
+          "line": 206,
+          "quote": "The conversion to using 300mm wafers from 200mm wafers, which began in 2002 and continued in 2003, allows for more efficient use of our capital investment in equipment by providing more than twice as many equivalent chips per wafer."
+        }
+      ],
+      "verified": true
+    },
+    {
+      "title": "New microarchitecture promised for second half of 2006",
+      "topic": "product launch",
+      "promised_on": "2005-02-22",
+      "due": "second half of 2006",
+      "verdict": "kept",
+      "explanation": "The Intel Core microarchitecture was introduced in 2006, as the 2008 annual report later confirms when describing the completed transition to it.",
+      "evidence": [
+        {
+          "file": null,
+          "line": 3572,
+          "quote": "We also expect to launch a new microarchitecture in the second half of 2006 that we believe will deliver performance-per-watt leadership in the desktop, mobile and server market segments."
+        },
+        {
+          "file": "intc/2008-02-20_10-K.txt",
+          "line": 2816,
+          "quote": "In 2007, we completed our transition to the Intel Core microarchitecture, initially launched in 2006, in all market segments."
+        }
+      ],
+      "verified": false
+    }
+  ]
+}
