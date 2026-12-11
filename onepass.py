@@ -35,7 +35,7 @@ FORMAT = """Return ONLY a JSON array (max {n} items, best first). Each item:
   "fix": str}}
 Every quote MUST be copied verbatim from the cited file; findings with invented quotes are discarded."""
 
-def collect(roots, max_tokens):
+def collect(roots, max_tokens, skip=None):
     files = []
     for root in roots:
         if root.startswith("http"):
@@ -46,7 +46,7 @@ def collect(roots, max_tokens):
                 [str(p.relative_to(r)) for p in r.rglob("*") if p.is_file()]
         for n in sorted(names):
             p = r / n
-            if SKIP.search(n) or not p.is_file() or p.stat().st_size > 2_000_000: continue
+            if SKIP.search(n) or (skip and re.search(skip, n)) or not p.is_file() or p.stat().st_size > 2_000_000: continue
             try: files.append((f"{r.name}/{n}", p.read_text()))
             except (UnicodeDecodeError, OSError): pass
     budget, out, used = max_tokens * CHARS_PER_TOKEN, [], 0
@@ -68,7 +68,7 @@ def call(system, user, effort, max_out=200_000):
                        "stream_options": {"include_usage": True},
                        "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}).encode()
     req = urllib.request.Request(API, body, {"Authorization": f"Bearer {os.environ['SUBQ_API_KEY']}", "Content-Type": "application/json"})
-    content, usage, n = [], None, 0
+    content, usage, n, finish = [], None, 0, None
     with urllib.request.urlopen(req, timeout=900) as r:
         for line in r:
             line = line.decode().strip()
@@ -77,9 +77,11 @@ def call(system, user, effort, max_out=200_000):
             usage = ch.get("usage") or usage
             for c in ch.get("choices", []):
                 content.append((c.get("delta") or {}).get("content") or "")
+                finish = c.get("finish_reason") or finish
             n += 1
             if n % 500 == 0: print(f"  ...{n} chunks", file=sys.stderr, flush=True)
-    return {"choices": [{"message": {"content": "".join(content)}}], "usage": usage}
+    if not finish: print("STREAM CUT before finish (server caps responses at ~30 min): lower --effort or shrink the context", file=sys.stderr)
+    return {"choices": [{"message": {"content": "".join(content)}, "finish_reason": finish}], "usage": usage}
 
 def parse(content):
     m = re.search(r"\[.*\]", content or "", re.S)
@@ -109,9 +111,10 @@ def main():
     a.add_argument("--out", default="findings.json")
     a.add_argument("--max-out", type=int, default=200_000)
     a.add_argument("--reground", action="store_true", help="re-verify an existing --out file")
+    a.add_argument("--skip", help="regex of paths to leave out, e.g. tests")
     a.add_argument("--dry", action="store_true", help="pack only, print size")
     o = a.parse_args()
-    files = collect(o.sources, o.max_tokens)
+    files = collect(o.sources, o.max_tokens, o.skip)
     ctx = pack(files)
     print(f"{len(files)} files, ~{len(ctx)/CHARS_PER_TOKEN/1e6:.2f}M tokens in ONE request", file=sys.stderr)
     if o.dry: return
@@ -120,7 +123,7 @@ def main():
         print(sum(f["verified"] for f in d["findings"]), "/", len(d["findings"]), "verified", file=sys.stderr); return
     t = time.time()
     r = call(PROMPTS[o.mode] + "\n\n" + FORMATS.get(o.mode, FORMAT).format(n=o.n), ctx, o.effort, o.max_out)
-    if not r["choices"][0]["message"]["content"]: print("EMPTY ANSWER: reasoning used the whole budget, raise --max-out or lower --effort", file=sys.stderr)
+    if not r["choices"][0]["message"]["content"] and r["choices"][0]["finish_reason"] == "length": print("EMPTY ANSWER: reasoning used the whole budget, raise --max-out or lower --effort", file=sys.stderr)
     findings = ground(parse(r["choices"][0]["message"]["content"]), files)
     json.dump({"usage": r.get("usage"), "seconds": round(time.time() - t), "findings": findings}, open(o.out, "w"), indent=2)
     ok = [f for f in findings if f["verified"]]
