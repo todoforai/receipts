@@ -13,5 +13,5 @@ args, fl = ["ffmpeg", "-y", "-loglevel", "error", "-i", "receipts-silent.mp4"], 
 for k, (f, at, vol, dur) in enumerate(ev, 1):
     args += ["-i", f]
     fl.append(f"[{k}:a]atrim=0:{dur},afade=t=out:st={dur-0.12}:d=0.12,volume={vol},adelay={int(at*1000)}:all=1[a{k}]")
-fl.append("".join(f"[a{k}]" for k in range(1, len(ev) + 1)) + f"amix=inputs={len(ev)}:normalize=0,alimiter=limit=0.9,apad[a]")
+fl.append("".join(f"[a{k}]" for k in range(1, len(ev) + 1)) + f"amix=inputs={len(ev)}:normalize=0,volume=3.5,alimiter=limit=0.9,apad[a]")
 subprocess.run(args + ["-filter_complex", ";".join(fl), "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", sys.argv[1] if len(sys.argv) > 1 else "receipts.mp4"], check=True)
