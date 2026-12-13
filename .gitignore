@@ -5,3 +5,8 @@ log-*.txt
 data/
 runs-*-v*.json
 .env
+video/*.mp3
+video/receipts-silent.mp4
+video/render.log
+__pycache__/
+bugs*
