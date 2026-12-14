@@ -10,7 +10,6 @@ CSS = (pathlib.Path(__file__).parent / "site.css").read_text()
 
 def page(title, body, desc, og=None, url=""):
     og = og or f"{BASE}/og.png"
-    return f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:image" content="{og}">
 <meta property="og:url" content="{BASE}{url}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{og}">
