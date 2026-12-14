@@ -58,6 +58,10 @@ def main():
         d = json.load(open(p))
         items = sorted([x for x in d["findings"] if x.get("verified")], key=lambda x: x["promised_on"])
         if items: data[t] = (items, (d.get("usage") or {}).get("prompt_tokens", 0))
+    play = SITE / "play"
+    play.mkdir(parents=True, exist_ok=True)
+    for name, source in [("index.html", "your-call.html"), ("card.png", "card.png")]:
+        (play / name).write_bytes((pathlib.Path("video") / source).read_bytes())
     og_jobs = []
     for t, (items, usage) in data.items():
         c, settled, missed = stats(items)
