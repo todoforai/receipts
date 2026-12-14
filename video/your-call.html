@@ -1,13 +1,58 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Receipts · 353 cars short. Close enough?</title>
-<meta name="twitter:card" content="summary_large_image"><meta property="og:title" content="353 cars short. Close enough?"><meta property="og:description" content="Tesla, Meta and Boeing. You make the call."><meta property="og:image" content="https://receipts.todofor.ai/play/card.png">
+<title>Receipts · Can you guess what happened?</title>
+<meta name="twitter:card" content="summary_large_image"><meta property="og:title" content="Can you guess what happened?"><meta property="og:description" content="Three company forecasts. Guess the results, then see the filings."><meta property="og:image" content="https://receipts.todofor.ai/play/card.png?v=2">
 <style>main{overflow:clip;min-height:100vh}footer{flex-wrap:wrap}
 *{box-sizing:border-box}body{margin:0}main{background:#193e34 radial-gradient(#ffffff0c 1px,transparent 1px) 0 0/5px 5px;padding:24px 16px 38px;color:#242420;font:15px/1.45 'Courier New',monospace}article{max-width:520px;margin:auto;background:#fff9e9;position:relative;padding:22px clamp(18px,5vw,36px) 26px;box-shadow:0 12px 30px #001c1780}article:after{content:'';position:absolute;top:100%;left:0;right:0;height:8px;background:linear-gradient(135deg,#fff9e9 50%,transparent 51%) 0 0/16px 8px,linear-gradient(225deg,#fff9e9 50%,transparent 51%) 0 0/16px 8px}header,.buttons,footer{display:flex;justify-content:space-between;align-items:center;gap:10px}header{font-weight:bold;border-bottom:1px dashed;padding-bottom:12px}small{font-size:13px;color:#59564c}h1{font:normal clamp(34px,6vw,48px)/1.02 Georgia,serif;letter-spacing:-1.6px;margin:22px 0 18px}p{margin:8px 0 14px}mark{background:#ffe27d;color:inherit}strong{font:bold clamp(42px,8vw,60px)/1.2 'Courier New',monospace;letter-spacing:-3px;display:block}button{font:700 16px Arial;flex:1;background:transparent;color:#222;border:2px solid #222;padding:14px 5px;cursor:pointer;box-shadow:0 3px #222}button:hover,button:focus-visible{background:#ffe27d}button:active{transform:translateY(3px);box-shadow:none}section{border-top:1px dashed;padding-top:16px;margin-top:18px}aside{font:italic bold 26px Georgia;color:#b73321;transform:rotate(-3deg);transform-origin:left;display:inline-block;border:3px double;padding:2px 9px;margin:6px 0 8px;animation:hit .24s cubic-bezier(.22,1,.36,1)}@keyframes hit{from{transform:scale(1.35) rotate(-8deg);opacity:0}}a{color:inherit}footer{margin-top:14px;font-size:13px}footer button{flex:none;padding:9px 14px;font-size:14px}nav{max-width:520px;margin:24px auto 0;color:#efe9d7;text-align:center;font-size:13px}@media(prefers-reduced-motion:reduce){aside{animation:none}}
+.buttons{display:grid;gap:12px}button{text-align:left;padding:14px}h1{font-size:clamp(30px,5vw,39px);line-height:1.1;letter-spacing:-1px}
+p{font:18px/1.45 Arial,sans-serif}strong{font-size:36px}header{font-size:14px}aside{font-size:22px}section button:only-of-type{background:#ffe27d;width:100%;margin-top:16px;text-align:center}
 </style>
-<main><article id="slip"></article><nav>Receipts · <a target="_blank" href="https://receipts.todofor.ai/">Browse all 85 receipts</a><br>One SubQ Savant request per company</nav></main>
+<body><main><article id="slip" aria-live="polite"></article>
+<nav><a href="/">Browse all 85 receipts</a><br>One SubQ Savant request per company</nav></main>
 <script>
-const cases=[['Tesla · 2020','353 cars short. Close enough?','“For full year 2020, vehicle deliveries should <mark>comfortably exceed</mark> 500,000 units.”','Final deliveries','499,647','Close enough','They missed','Fair enough.','A miss is a miss.','Tesla called it “half a million vehicles, in line with our most recent guidance.” The final count was 0.07% below 500,000.','tsla/12','Meta'],['Meta · 2022','How flat is “flat”?','Meta expected to end 2023 with roughly as many employees as in Q3 2022. Back then it had <mark>87,314</mark>.','Employees at the end of 2023','67,317','Plans change','That’s a miss','Plans change.','You’d call it a miss.','That’s 19,997 fewer people. The original wording was “approximately in-line with third quarter 2022 levels.”','meta/8','Boeing'],['Boeing · 777X','When does late become broken?','First delivery was targeted for <mark>2020</mark>. Then 2025. In October 2025 Boeing moved the target again.','New target in that update','2027','Still late','Broken','You’d give it time.','Seven years is enough.','Boeing recorded a $4.9 billion pre-tax charge in that same update. 2027 was a revised target, not a delivery.','ba/3','Tesla']];
-const slip=document.getElementById('slip');function show(i){const c=cases[i];slip.innerHTML=`<header>${c[0]}<small>RECEIPTS / 0${i+1}</small></header><h1>${c[1]}</h1><p>${c[2]}</p><small>${c[3]}</small><strong>${c[4]}</strong><section aria-live="polite"><div class="buttons"><button>${c[5]}</button><button>${c[6]}</button></div></section>`;slip.querySelectorAll('button').forEach((b,j)=>b.onclick=()=>{slip.querySelector('section').innerHTML=`<aside>${c[7+j]}</aside><p>${c[9]}</p><footer><a target="_blank" href="https://receipts.todofor.ai/${c[10]}/">Read the excerpts</a><button>Next: ${c[11]} →</button></footer>`;slip.querySelector('button').onclick=()=>show((i+1)%cases.length)})}show(0)
-</script>
-
-</html>
+const questions = [
+  {
+    company: 'Tesla', source: 'tsla/12',
+    forecast: 'Tesla expected to “comfortably exceed” 500,000 vehicle deliveries in 2020.',
+    question: 'How many cars did Tesla actually deliver?',
+    choices: ['About 450,000', 'Just under 500,000', 'Over 550,000'], correct: 1,
+    result: '499,647 cars', detail: 'Tesla fell 353 cars short of half a million, according to its annual report.'
+  },
+  {
+    company: 'Meta', source: 'meta/8',
+    forecast: 'In 2022, Meta had 87,314 employees. It expected roughly the same number at the end of 2023.',
+    question: 'How many people worked at Meta by then?',
+    choices: ['About 67,000', 'About 87,000', 'About 107,000'], correct: 0,
+    result: '67,317 people', detail: 'Meta ended 2023 with 19,997 fewer employees than it had in September 2022.'
+  },
+  {
+    company: 'Boeing', source: 'ba/3',
+    forecast: 'Boeing originally planned to deliver its first 777X in 2020.',
+    question: 'By October 2025, what year was Boeing aiming for?',
+    choices: ['2025', '2026', '2027'], correct: 2,
+    result: '2027', detail: 'Boeing moved its target back seven years. That was a forecast, not an actual delivery.'
+  }
+];
+const slip = document.getElementById('slip');
+let score = 0;
+function show(i) {
+  const q = questions[i];
+  if (!i) score = 0;
+  slip.innerHTML = `<header>Receipts quiz <span>${i+1} of ${questions.length}</span></header>
+    <p>${q.forecast}</p><h1>${q.question}</h1>
+    <small>Pick one answer</small><section class="buttons">${q.choices.map(c=>`<button>${c}</button>`).join('')}</section>`;
+  slip.querySelectorAll('button').forEach((button,j) => button.onclick = () => {
+    const right = j === q.correct;
+    if (right) score++;
+    const next = questions[i+1];
+    slip.innerHTML = `<header>${q.company} <span>Score: ${score}/${i+1}</span></header>
+      <h1>${right?'Correct!':'Not quite.'}</h1><strong>${q.result}</strong><p>${q.detail}</p>
+      <a target="_blank" rel="noopener" href="/${q.source}/">Read ${q.company}’s filing excerpts ↗</a>
+      <section>${next?'':`<b>Final score: ${score} out of ${questions.length}</b>`}
+      <button>${next?`Next: ${next.company} →`:'Play again'}</button></section>`;
+    const advance = slip.querySelector('button');
+    advance.onclick = () => {show(next ? i+1 : 0);slip.querySelector('button').focus()};
+    advance.focus();
+  });
+}
+show(0);
+</script></body></html>
