@@ -1,15 +1,15 @@
 # Receipts
 
-**Every promise a company made in its SEC filings, and whether it kept it.**
+**Company targets checked against later SEC filings.**
 Live: **https://receipts.todofor.ai** · `#BuiltWithSavant`
 
-We gave [SubQ Savant](https://subq.ai) every 10-K and every quarterly shareholder letter that Tesla, Nvidia, Meta, Boeing, Intel and Rivian ever filed (14M tokens in total) with one job: find every dated, checkable promise and settle it from the company's own later filings.
+We gave [SubQ Savant](https://subq.ai) 10-Ks and quarterly releases from Tesla, Nvidia, Meta, Boeing, Intel and Rivian (14M tokens in total) with one job: find every dated, checkable promise and settle it from the company's own later filings.
 
-Result: **35 of 74 settled promises were not kept on time.** For example, Tesla 2020: *"comfortably exceed 500,000 deliveries"*, then 499,550 delivered.
+Result: **35 of 74 settled promises were not kept on time.** For example, Tesla 2020: *"comfortably exceed 500,000"*, then 499,647 delivered (final 10-K, up from 499,550 initially reported).
 
 ## How it uses Savant's long context
 
-**One company, one request.** A company's full filing history (0.8M–3.2M tokens) goes into a **single** `subq-savant-1.4` call. No chunking, no RAG, no agent loop.
+**One company, one request.** A company's selected filings (0.8M–3.2M tokens) goes into a **single** `subq-savant-1.4` call. No chunking, no RAG, no agent loop.
 
 That is the point. Settling a promise means connecting two documents that can be years apart and share no keywords:
 
@@ -58,7 +58,7 @@ Notes from building it:
 - `fetch_edgar.py`: SEC EDGAR downloader
 - `build_site.py`, `site.css`: static site (no backend, any web server)
 - `tools/og.mjs`: per-promise share images
-- `runs-*.json`: the actual Savant output used on the site
+- `runs-*.json`: Savant findings with editorial corrections, including Tesla’s final 2020 delivery figure
 
 Verdicts are machine-generated from public SEC filings and are not investment advice.
 

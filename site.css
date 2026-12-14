@@ -59,3 +59,19 @@ pre{background:#131A21;padding:16px;overflow:auto;font-size:13px;color:#C9CED4}
 .ogone .r{width:760px;animation:none;font-size:18px}.ogone .stamp{animation:none;font-size:60px;bottom:auto;top:60px;right:30px}.ogone h2{font-size:46px}
 @media (max-width:560px){.hero h1{font-size:68px}.it button,.ex{grid-template-columns:5.4em 1fr auto}.ex{padding-left:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+:root{--fade:#626970}
+.hero{padding:24px clamp(18px,4vw,46px) 36px;animation-duration:.78s}
+.hero h1{font-size:clamp(54px,9vw,76px);margin-bottom:6px}
+.example{border-block:2px dashed #b6bcc1;text-align:left;padding:16px 0;margin:18px 0}
+.example small{color:var(--fade);font-weight:600}
+.example p{margin:4px 0 16px;font-size:clamp(16px,2vw,19px);font-weight:600}
+.result{display:flex;justify-content:space-between;align-items:center;padding:6px 6px 0 0}
+.result strong{font:clamp(42px,10vw,68px)/1.2 Anton,sans-serif}
+.result .stamp,.solo .one .stamp{position:static;display:inline-block;animation-delay:.72s}
+.solo .one .stamp{margin:18px 0 4px;font-size:28px}
+.hero a{text-decoration:underline;text-underline-offset:4px;font-weight:600}
+.summary{text-align:center;margin:32px auto 22px;color:#cbd4db}
+.summary h2{color:white;font:400 clamp(24px,4vw,34px)/1.3 Anton,sans-serif;margin:0 0 8px}
+.wall{margin-top:0;gap:clamp(12px,3vw,26px)}.mini{animation:in .4s var(--d) var(--ease) both}
+.credit{color:#b4bfc8}.ogone .stamp{top:12px;font-size:32px}
+@media(max-width:400px){.hero a{font-size:13px}.result .stamp{font-size:20px;padding:5px}.mini{padding-inline:12px}}

@@ -1,30 +1,29 @@
-# X posts for @cviklihamar (launch: Mon Dec 14)
+# X drafts for @cviklihamar
 
-## 1. Main post (attach receipts.mp4)
-tesla 2020: "comfortably exceed 500,000" deliveries. actual: 499,550.
+## Launch · attach receipts.mp4
+tesla expected to “comfortably exceed 500,000” deliveries in 2020.
 
-one savant request per company, a decade+ of their sec filings each. 35 of 74 promises not kept on time.
+final count: 499,647.
 
-receipts.todofor.ai
-github.com/todoforai/receipts
+we checked 6 companies with savant. 35 of 74 targets were late or missed.
+
+https://receipts.todofor.ai
+https://github.com/todoforai/receipts
 @subquadratic #BuiltWithSavant #contest
 
-## Thread replies (no hashtags)
-2/ how: tesla's whole sec history is 2.6M tokens. it goes in as ONE request, so the 2016 promise and the 2021 letter that quietly drops it get read together. rag can't link those, they don't share keywords.
+## Replies
 
-3/ it doesn't get to make stuff up. a dumb script checks every quote word for word against the filings. no match, finding deleted.
+the fun part: tesla’s january release said 499,550. the annual report added 97. still 353 short of half a million.
+https://receipts.todofor.ai/tsla/12/
 
-4/ boeing 2014: 777x first delivery "targeted for 2020". now it's 2027, plus a $4.9B charge.
+2.6 million tokens of tesla filings in one request. the original target, the revisions and the final number all fit together.
+
+a script checks each quote against the filings. the verdict is still a judgment call, so you can read the excerpts yourself.
+
+boeing’s 777x delivery target went from 2020 to 2025 to 2027. that last update came with a $4.9 billion pre-tax charge.
 https://receipts.todofor.ai/ba/3/
 
-5/ nvidia 2021: the $40B arm deal closes in q1 2022. it didn't. $1.35B prepayment written off.
-https://receipts.todofor.ai/nvda/9/
-
-6/ meta oct 2022: headcount at end of 2023 "roughly flat". it ended ~20,000 lower.
+meta expected headcount to stay roughly flat. it went from 87,314 to 67,317.
 https://receipts.todofor.ai/meta/8/
 
-7/ which company next? reply with a ticker.
-
-## Standalone follow-ups (Tue/Wed, keep the thread alive for Most Viral)
-- rivian guided 57,000 cars for 2024, built 49,476. then guided 46-51k for 2025, delivered 42,247. https://receipts.todofor.ai/rivn/10/
-- intel: tower semiconductor "closes h1 2023". it didn't. $353M breakup fee.
+which company next? reply with a ticker.

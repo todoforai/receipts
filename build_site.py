@@ -64,7 +64,7 @@ def main():
         out = SITE / t; out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(page(f"Receipts: {NAMES[t]} missed {missed} of {settled} promises",
             NAV + '<div class="slot"></div><main class="desk">' + receipt(t, items, usage) + "</main>" + FOOT + SCRIPT,
-            f"Every promise {NAMES[t]} made in its SEC filings, checked against what happened next.", f"{BASE}/{t}/og.png", f"/{t}/"))
+            f"Selected targets {NAMES[t]} set in its SEC filings, checked against what happened next.", f"{BASE}/{t}/og.png", f"/{t}/"))
         og_jobs.append((f"{t}/og-src.html", f"{t}/og.png"))
         (out / "og-src.html").write_text(page("og", f'<main class="og"><div class="ogl"><h1>RECEIPTS</h1><p>{e(NAMES[t])}</p></div><div class="ogr"><b>{missed}/{settled}</b><span>promises not on time</span></div></main>', ""))
         for i, x in enumerate(items):
@@ -78,18 +78,21 @@ def main():
     cards = "".join(f'''<a class="mini {('hot' if stats(v[0])[2]*2 > stats(v[0])[1] else '')}" href="/{t}/" style="--d:{k*160}ms"><span class="mt">{t.upper()}</span><span class="mn">{e(NAMES[t])}</span>
 <span class="ms">{stats(v[0])[2]}<small>/{stats(v[0])[1]}</small></span><span class="ml">not on time</span></a>''' for k, (t, v) in enumerate(data.items()))
     total_tok = sum(u for _, u in data.values()); total = sum(stats(v[0])[1] for v in data.values()); miss = sum(stats(v[0])[2] for v in data.values())
-    (SITE / "index.html").write_text(page("Receipts: every promise, in their own filings",
+    (SITE / "index.html").write_text(page("Receipts: what companies promised vs. what happened",
         NAV + f'''<div class="slot"></div><main class="home"><section class="hero"><h1>RECEIPTS</h1>
-<p>We gave an AI every annual report and shareholder letter that {len(data)} {"company" if len(data)==1 else "companies"} ever filed, {total_tok/1e6:.0f} million tokens, and one job: find every promise and check what happened.</p>
-<p class="tally"><b>{miss}</b> of <b>{total}</b> settled promises were not kept on time.</p></section>
+<div>Tesla · 2020 vehicle deliveries</div>
+<div class="example broken"><small>JAN 2020 · TARGET</small><p>“For full year 2020, vehicle deliveries should comfortably exceed 500,000 units.”</p>
+<small>FEB 2021 · FINAL COUNT IN THE 10-K</small><div class="result"><strong>499,647</strong><span class="stamp">MISSED</span></div></div>
+<a href="/tsla/12/">Read the Tesla excerpts →</a></section>
+<div class="summary"><h2>{miss} of {total} settled targets were late or missed.</h2>Explore the receipts by company ↓</div>
 <section class="wall">{cards}</section>
-<section class="how"><h2>How it works</h2><p>Each company's full SEC history goes into a single SubQ Savant request, up to 3.8M tokens, so a 2016 promise and the 2021 letter that quietly drops it are read together. Savant extracts every dated, checkable promise and settles it from later filings. Then a plain script checks that every quote appears word for word in the source document and throws out any that don't.</p>
+<section class="how"><h2>How it works</h2><p>SubQ Savant read {total_tok/1e6:.0f} million tokens of annual reports and earnings releases in {len(data)} requests, one per company. That puts the original target, revisions and final result in the same context.</p><p>We check each quoted passage against the filings. The verdicts are AI interpretations, not a complete list or a ranking. Pending targets don’t count toward the totals.</p>
 <pre>
 git clone https://github.com/todoforai/receipts && cd receipts
-./fetch_edgar.py AAPL && ./onepass.py data/AAPL --mode promises</pre></section></main>''' + FOOT,
+./fetch_edgar.py AAPL data/AAPL && ./onepass.py data/AAPL --mode promises</pre></section></main>''' + FOOT,
         f"{miss} of {total} corporate promises not kept on time. Every quote from the companies' own SEC filings."))
     og_jobs.append(("og-src-home.html", "og.png"))
-    (SITE / "og-src-home.html").write_text(page("og", f'<main class="og"><div class="ogl"><h1>RECEIPTS</h1><p>{len(data)} companies, every promise</p></div><div class="ogr"><b>{miss}/{total}</b><span>not on time</span></div></main>', ""))
+    (SITE / "og-src-home.html").write_text(page("og", f'<main class="og"><div class="ogl"><h1>RECEIPTS</h1><p>{len(data)} companies, one request each</p></div><div class="ogr"><b>{miss}/{total}</b><span>not on time</span></div></main>', ""))
     json.dump(og_jobs, open(SITE / "og-jobs.json", "w"))
     print(f"{len(data)} companies, {sum(len(v[0]) for v in data.values())} promise pages, {len(og_jobs)} OG images", file=sys.stderr)
 

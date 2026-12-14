@@ -205,7 +205,7 @@
       "promised_on": "2020-01-29",
       "due": "2020-12-31",
       "verdict": "broken",
-      "explanation": "Tesla delivered 499,550 vehicles in 2020, just below 500,000 and not 'comfortably' above it.",
+      "explanation": "Tesla initially reported 499,550 deliveries. Its annual report put the final count at 499,647, still 353 below 500,000.",
       "evidence": [
         {
           "file": "tsla/2020-01-29_letter_tsla-ex991_340.txt",
@@ -221,6 +221,11 @@
           "file": "tsla/2021-01-04_letter_tsla-ex991_7.txt",
           "line": 37,
           "quote": "499,550"
+        },
+        {
+          "file": "tsla/2021-02-08_10-K.txt",
+          "line": 3177,
+          "quote": "In 2020, we produced 509,737 vehicles and delivered 499,647 vehicles."
         }
       ],
       "verified": true

@@ -36,7 +36,7 @@ body{margin:0;width:1080px;height:1080px;overflow:hidden;background:#26313C radi
 #end .by{margin-top:26px;color:#9AA4AE;font-size:22px}
 </style>
 <div id="paper">
- <div class="h1">RECEIPTS</div><div class="h2">TESLA, INC.</div><div class="h3">promises from its own SEC filings</div><div class="rule"></div>
+ <div class="h1">RECEIPTS</div><div class="h2">TESLA, INC.</div><div class="h3">selected targets from Tesla’s SEC filings</div><div class="rule"></div>
  <div id="rows"></div>
  <div class="rule"></div>
  <div class="tot" id="tot"><span>NOT KEPT<br>ON TIME</span><b>11 / 18</b></div>
@@ -44,7 +44,7 @@ body{margin:0;width:1080px;height:1080px;overflow:hidden;background:#26313C radi
 <div id="printer"><i></i>reading <b>16 years of Tesla filings</b> · one request · <b>2.6M tokens</b><br><br>SubQ Savant</div>
 <div id="cap"><span></span></div>
 <div id="dim"></div>
-<div id="call"><div class="k">2020 · Tesla promised</div><div class="q">“comfortably exceed 500,000” deliveries</div><div class="k">delivered</div><div class="n">499,550</div></div>
+<div id="call"><div class="k">2020 · Tesla promised</div><div class="q">“comfortably exceed 500,000” deliveries</div><div class="k">final deliveries · 2020 Form 10-K</div><div class="n">499,647</div></div>
 <div id="end"><div class="h1">RECEIPTS</div><div class="big"><em>35 of 74</em> corporate promises<br>not kept on time</div><div class="co">tesla · nvidia · meta · boeing · intel · rivian</div><div class="url">receipts.todofor.ai</div><div class="by">every quote word for word from their own SEC filings · built with SubQ Savant</div></div>
 <script>
 const R=[["2010","Model S launch in 2012","kept"],["2012","Model X production starts late 2013","late"],["2015","2015 deliveries of about 55,000","broken"],
@@ -57,7 +57,7 @@ const SLOT=836, qo=x=>1-Math.pow(1-x,5), eio=x=>x<.5?16*x**5:1-Math.pow(-2*x+2,5
 const rowEls=[...document.querySelectorAll(".row")], bottom=el=>el.offsetTop+el.offsetHeight;
 const T=[]; let t0=2.0; rowEls.forEach((el,i)=>{T.push({t:t0,b:bottom(el),st:el.querySelector(".st")}); t0+=1.5; if(i==7)t0+=4.6;});
 const totT=t0+0.2, TOT=bottom(tot);
-const CAPS=[[0.3,3.6,"we gave an AI 16 years of tesla sec filings"],[3.9,7.6,"one request. find every promise. check it."]];
+const CAPS=[[0.3,3.6,"we gave an AI 16 years of tesla sec filings"],[3.9,7.6,"one request. check the targets."]];
 window.seek=t=>{
   // paper boundary: header prints linearly 0.2→1.7, then each row eases in
   let b=bottom(document.querySelector(".rule"))*cl((t-0.2)/1.5);
